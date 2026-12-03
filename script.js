@@ -8,14 +8,14 @@
     var buttons = document.querySelectorAll('.lang button');
     var titles = {
         cs: document.title,
-        en: 'Oliver Hruban | developer & software architect | Prague'
+        en: 'Oliver Hruban | developer & software architect | Prague & remote'
     };
 
     nodes.forEach(function (el) { el.setAttribute('data-cs', el.innerHTML); });
     labels.forEach(function (el) { el.setAttribute('data-cs-label', el.getAttribute('aria-label')); });
     imgs.forEach(function (el) { el.setAttribute('data-cs-alt', el.getAttribute('alt')); });
 
-    function setLang(lang) {
+    function setLang(lang, remember) {
         var en = lang === 'en';
         nodes.forEach(function (el) { el.innerHTML = en ? el.getAttribute('data-en') : el.getAttribute('data-cs'); });
         imgs.forEach(function (el) { el.setAttribute('alt', en ? el.getAttribute('data-en-alt') : el.getAttribute('data-cs-alt')); });
@@ -23,16 +23,25 @@
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
         document.documentElement.lang = lang;
         document.title = titles[lang];
-        try { localStorage.setItem('lang', lang); } catch (e) { }
+        if (remember) { try { localStorage.setItem('lang', lang); } catch (e) { } }
     }
 
     buttons.forEach(function (b) {
-        b.addEventListener('click', function () { setLang(b.dataset.lang); });
+        b.addEventListener('click', function () { setLang(b.dataset.lang, true); });
     });
 
     var wanted = new URLSearchParams(location.search).get('lang');
     if (!wanted) { try { wanted = localStorage.getItem('lang'); } catch (e) { } }
-    if (!wanted) { wanted = /^(cs|sk)/i.test(navigator.language || '') ? 'cs' : 'en'; }
+    if (!wanted) {
+        // first browser language we support wins; Slovak readers get Czech
+        var prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+        for (var i = 0; i < prefs.length && !wanted; i++) {
+            var code = String(prefs[i]).toLowerCase().slice(0, 2);
+            if (code === 'cs' || code === 'sk') { wanted = 'cs'; }
+            else if (code === 'en') { wanted = 'en'; }
+        }
+        if (!wanted) { wanted = 'en'; }
+    }
     if (wanted === 'en') { setLang('en'); }
 
     // reveal on scroll
