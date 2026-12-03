@@ -1,5 +1,7 @@
-// CZ / EN switch. Czech is the default markup; English lives in data-en / data-en-alt.
+// CZ / EN switch + reveal on scroll. Czech is the default markup; English lives in data-en / data-en-alt.
 (function () {
+    document.documentElement.classList.add('js');
+
     var nodes = document.querySelectorAll('[data-en]');
     var imgs = document.querySelectorAll('[data-en-alt]');
     var buttons = document.querySelectorAll('.lang button');
@@ -29,4 +31,17 @@
     if (!wanted) { try { wanted = localStorage.getItem('lang'); } catch (e) { } }
     if (!wanted) { wanted = /^(cs|sk)/i.test(navigator.language || '') ? 'cs' : 'en'; }
     if (wanted === 'en') { setLang('en'); }
+
+    // reveal on scroll
+    var items = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+            });
+        }, { threshold: 0.1 });
+        items.forEach(function (el) { io.observe(el); });
+    } else {
+        items.forEach(function (el) { el.classList.add('in'); });
+    }
 })();
