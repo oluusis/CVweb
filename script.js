@@ -5,6 +5,7 @@
     var nodes = document.querySelectorAll('[data-en]');
     var imgs = document.querySelectorAll('[data-en-alt]');
     var labels = document.querySelectorAll('[data-en-label]');
+    var hrefs = document.querySelectorAll('[data-en-href]');
     var buttons = document.querySelectorAll('.lang button');
     var titles = {
         cs: document.title,
@@ -13,12 +14,14 @@
 
     nodes.forEach(function (el) { el.setAttribute('data-cs', el.innerHTML); });
     labels.forEach(function (el) { el.setAttribute('data-cs-label', el.getAttribute('aria-label')); });
+    hrefs.forEach(function (el) { el.setAttribute('data-cs-href', el.getAttribute('href')); });
     imgs.forEach(function (el) { el.setAttribute('data-cs-alt', el.getAttribute('alt')); });
 
     function setLang(lang, remember) {
         var en = lang === 'en';
         nodes.forEach(function (el) { el.innerHTML = en ? el.getAttribute('data-en') : el.getAttribute('data-cs'); });
         imgs.forEach(function (el) { el.setAttribute('alt', en ? el.getAttribute('data-en-alt') : el.getAttribute('data-cs-alt')); });
+        hrefs.forEach(function (el) { el.setAttribute('href', en ? el.getAttribute('data-en-href') : el.getAttribute('data-cs-href')); });
         labels.forEach(function (el) { el.setAttribute('aria-label', en ? el.getAttribute('data-en-label') : el.getAttribute('data-cs-label')); });
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
         document.documentElement.lang = lang;
