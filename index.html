@@ -4,377 +4,207 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oliver Hruban - Životopis</title>
+    <title>Oliver Hruban – vývojář aplikací, backendu a AI | Praha</title>
+    <meta name="description" content="Freelance vývojář z Prahy: mobilní aplikace ve Flutteru, backend v ASP.NET Core, e-shopy a AI automatizace. Reálné projekty v produkci, dostupný pro nové zakázky.">
+    <meta name="author" content="Oliver Hruban">
+    <meta name="theme-color" content="#0f1115">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Oliver Hruban – vývojář mobilních aplikací, backendu a AI automatizací">
+    <meta property="og:description" content="Flutter, ASP.NET Core, e-shopy a AI agenti. Reálné projekty v produkci. Praha, dostupný pro projekty.">
+    <meta property="og:image" content="images/merit-friends-screen-friends.webp">
+    <meta property="og:locale" content="cs_CZ">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
-        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
 </head>
 
 <body>
-    <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3 ">
+    <a class="skip" href="#main" data-en="Skip to content">Přeskočit na obsah</a>
 
-            <div class="container-fluid navigation-bar header">
-
-                <div>
-                    <div class="flex-column">
-                        <div id="logo">
-                            <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index"><strong>Oliver
-                                    Hruban</strong></a>
-                        </div>
-                        <div class="padLeft mt-2">
-
-                            <p class="line-1 anim-typewriter">C# Junior Developer</p>
-
-
-
-
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="">
-                    <a class="text-dark" asp-area="" asp-controller="Home" asp-action="Index">
-                        <h6>Profil</h6>
-                    </a>
-                    &nbsp;<h6>/</h6> &nbsp;
-                    <a class="text-dark" asp-area="" asp-controller="Home" asp-action="Contact">
-                        <h6>Kontakt</h6>
-                    </a>
-                </div>
-
+    <header class="topbar">
+        <div class="wrap bar">
+            <a class="brand" href="#top">Oliver Hruban</a>
+            <nav aria-label="Navigace" class="nav">
+                <a href="#projects" data-en="Projects">Projekty</a>
+                <a href="#skills" data-en="What I do">Co umím</a>
+                <a href="#about" data-en="About">O mně</a>
+                <a href="#contact" data-en="Contact">Kontakt</a>
+            </nav>
+            <div class="lang" role="group" aria-label="Jazyk / Language">
+                <button type="button" data-lang="cs" aria-pressed="true">CZ</button>
+                <button type="button" data-lang="en" aria-pressed="false">EN</button>
             </div>
-        </nav>
+        </div>
     </header>
 
-    <main>
-        <div class="firstblock">
+    <main id="main">
+        <section class="hero wrap" id="top">
+            <p class="status"><span class="dot" aria-hidden="true"></span><span
+                    data-en="Praha · available for projects">Praha · dostupný pro projekty</span></p>
+            <h1>Oliver Hruban</h1>
+            <p class="lead" data-en="Developer of mobile apps, backends and AI automations.">Vývojář mobilních aplikací, backendu a AI automatizací.</p>
+            <p class="sub" data-en="I build and run real products end to end: from the Flutter app in the stores, through the .NET backend in the cloud, to the agents that automate the routine work around them.">Stavím a provozuju reálné produkty od začátku do konce: od Flutter aplikace v obchodech přes .NET backend v cloudu až po agenty, kteří automatizují rutinu kolem nich.</p>
+            <p class="cta">
+                <a class="btn primary" href="mailto:oliver.hruban@gmail.com" data-en="Write me an email">Napište mi e-mail</a>
+                <a class="btn" href="https://cz.linkedin.com/in/oliver-hruban-002394227" rel="noopener">LinkedIn</a>
+                <a class="btn" href="https://github.com/oluusis" rel="noopener">GitHub</a>
+            </p>
+            <p class="ico"><span data-en="Self-employed, ID no.">OSVČ, IČO</span>: <!-- TODO Brokie: IČO --><span class="todo">doplnit</span></p>
+        </section>
 
-            <div>
+        <section class="wrap section" id="projects" aria-labelledby="h-projects">
+            <p class="num">01</p>
+            <h2 id="h-projects" data-en="Projects">Projekty</h2>
+            <p class="intro" data-en="Things that really run. I built them and I operate them.">Věci, které opravdu běží. Postavil jsem je a provozuju je.</p>
 
-                <section class="scaleanim">
-                    <h2>this.status = "Open to work";</h2>
-
-                    <div>
-                        <p>
-                            I am looking for a job/trainee, ideally <strong>using the C# language</strong>. But I also
-                            like to
-                            learn new things. You
-                            can find a more detailed overview of IT knowledge below.
-                        </p>
-                        <p>
-                            I prefer to <strong>work in Prague</strong>, but in the case of an interesting offer, I am
-                            also
-                            willing to commute to another city (e.g. I have a background in Brno).
-                        </p>
-
-                        <p>
-                            Do not hesitate to contact me if you are interested! I look forward to a personal meeting.
+            <div class="cards">
+                <article class="card featured">
+                    <div class="card-media">
+                        <img src="images/merit-friends-screen-friends.webp" width="456" loading="lazy"
+                            alt="Obrazovka aplikace Merit Friends se seznamem přátel" data-en-alt="Merit Friends app screen with a list of friends">
+                        <img src="images/merit-friends-screen-profile.webp" width="456" loading="lazy"
+                            alt="Obrazovka aplikace Merit Friends s profilem" data-en-alt="Merit Friends app screen with a profile">
+                    </div>
+                    <div class="card-body">
+                        <h3>Merit Friends</h3>
+                        <p class="tag-line" data-en="Mobile app in production">Mobilní aplikace v produkci</p>
+                        <p data-en="Flutter app for iOS, Android and web that matches people by shared interests and lets them chat. Live on the App Store and Google Play. I handle the app, the backend and the releases.">Flutter aplikace pro iOS, Android a web, která propojuje lidi podle společných zájmů a umožňuje jim chatovat. Běží v App Store i Google Play. Mám na starosti aplikaci, backend i vydávání verzí.</p>
+                        <!-- TODO Brokie: number (users / downloads / ratings) -->
+                        <ul class="chips"><li>Flutter</li><li>Firebase</li><li>iOS</li><li>Android</li><li>CI/CD</li></ul>
+                        <p class="links">
+                            <a href="https://meritfriends.com" rel="noopener">meritfriends.com</a>
+                            <a href="https://apps.apple.com/cz/app/merit-friends-match-chat-meet/id6744964787" rel="noopener">App Store</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.meritfriends.app" rel="noopener">Google Play</a>
                         </p>
                     </div>
-                </section>
+                </article>
 
-                <table id="contact" class="scaleanim">
-                    <tr>
-                        <td>E-mail</td>
-                        <td><strong>oliver.hruban@gmail.com</strong></td>
-                    </tr>
+                <article class="card">
+                    <div class="card-body">
+                        <h3>OFApi</h3>
+                        <p class="tag-line" data-en="Backend of Merit Friends">Backend pro Merit Friends</p>
+                        <p data-en="REST API with realtime chat for the mobile and web clients. Authentication through Firebase, careful handling of personal data, deployed as containers on Google Kubernetes Engine.">REST API s chatem v reálném čase pro mobilní i webové klienty. Přihlášení přes Firebase, pečlivá práce s osobními údaji, nasazení v kontejnerech na Google Kubernetes Engine.</p>
+                        <!-- TODO Brokie: number (requests, uptime, users) -->
+                        <ul class="chips"><li>ASP.NET Core</li><li>C#</li><li>EF Core</li><li>PostgreSQL</li><li>SignalR</li><li>Docker</li><li>Kubernetes</li></ul>
+                    </div>
+                </article>
 
-                    <tr>
-                        <td>Phone</td>
-                        <td><strong>+420 604 535 446</strong></td>
-                    </tr>
+                <article class="card">
+                    <div class="card-body">
+                        <h3>Trad Bohemia</h3>
+                        <p class="tag-line" data-en="E-shop with print-on-demand">E-shop s tiskem na objednávku</p>
+                        <p data-en="Own online clothing shop: static pages plus two small server functions on Cloudflare. Stripe Checkout takes the payment, a signed webhook creates the order at Printful, which prints and ships it. No database, no stock.">Vlastní e-shop s oblečením: statické stránky a dvě malé serverové funkce na Cloudflare. Platbu přijme Stripe Checkout, podepsaný webhook založí objednávku v Printful, který zboží vytiskne a odešle. Bez databáze a bez skladu.</p>
+                        <ul class="chips"><li>Cloudflare Pages</li><li>Stripe</li><li>Printful</li><li>JavaScript</li></ul>
+                    </div>
+                </article>
 
-                    <tr>
-                        <td>Date of birth</td>
-                        <td><strong>18.03.2005</strong></td>
-                    </tr>
-
-                    <tr>
-                        <td>High School</td>
-                        <td>
-                            <strong>
-                                <a href="https://www.sssvt.cz/">SSŠVT</a>
-                            </strong> (maturita 2024)
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td>Foreign languages</td>
-                        <td><strong>English (level: B2), German (level: B1)</strong></td>
-                    </tr>
-
-                    <tr>
-                        <td>It skills</td>
-                        <td>
-                            <strong>
-                                <li>C# (Forms, WPF, Asp.net)</li>
-                                <li>JS, TS, React, Nest.Js</li>
-                                <li>SQL, MS SQL</li>
-                                <li>PhpmyAdmin</li>
-                                <li>HTML, CSS</li>
-                                <li>Unity2D, UE5</li>
-                                <li>Shell, Powershell</li>
-                                <li>Photoshop, Premier</li>
-                            </strong>
-
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td>GitHub</td>
-                        <td><strong><a href="https://github.com/oluusis">Here</a></strong></td>
-                    </tr>
-
-                    <tr>
-                        <td>Linkedin</td>
-                        <td>
-                            <strong>
-                                <a href="https://cz.linkedin.com/in/oliver-hruban-002394227">Here</a>
-                            </strong></strong>
-                        </td>
-                    </tr>
-                </table>
+                <article class="card">
+                    <div class="card-body">
+                        <h3 data-en="Own AI agent team">Vlastní tým AI agentů</h3>
+                        <p class="tag-line" data-en="Multi-agent automation">Multi-agentní automatizace</p>
+                        <p data-en="Orchestrated agents (Claude, Grok, local LLMs) that write code, review it, prepare releases and produce content across my projects. A board tracks every task, changes go through a testing branch before production, and private data stays on my machine.">Orchestrovaní agenti (Claude, Grok, lokální LLM), kteří napříč mými projekty píšou kód, dělají review, připravují vydání a tvoří obsah. Každý úkol je na boardu, změny jdou přes testovací větev před produkcí a soukromá data zůstávají na mém počítači.</p>
+                        <ul class="chips"><li>Claude Code</li><li>LLM workflows</li><li>Local LLM</li><li>Git</li></ul>
+                    </div>
+                </article>
             </div>
 
-
-            <div>
-                <img id="portraitImg" src="images/myPhoto.webp" alt="My photo">
+            <h3 class="minor-h" data-en="Earlier and school projects">Starší a školní projekty</h3>
+            <ul class="older">
+                <li>
+                    <a href="https://github.com/oluusis/RealityEstate-ASP-NET" rel="noopener">Reality Estate</a>
+                    <span data-en="– property management web app in ASP.NET with a user part and an admin part (offers, requests, reviews).">– webová aplikace pro správu nemovitostí v ASP.NET s uživatelskou a administrátorskou částí (nabídky, poptávky, recenze).</span>
+                </li>
+                <li>
+                    <a href="https://github.com/oluusis/Maze-solver/tree/main/Maze%20solver%20part%203" rel="noopener">Maze-solver</a>
+                    <span data-en="– C# Windows Forms app that generates and solves mazes.">– C# Windows Forms aplikace, která generuje a řeší bludiště.</span>
+                </li>
+            </ul>
+            <div class="older-shots">
+                <img src="images/index.png" loading="lazy" alt="Reality Estate, úvodní stránka" data-en-alt="Reality Estate, home page">
+                <img src="images/admin.png" loading="lazy" alt="Reality Estate, administrace" data-en-alt="Reality Estate, admin">
+                <img src="images/generator.png" loading="lazy" alt="Maze-solver, generátor bludiště" data-en-alt="Maze-solver, maze generator">
+                <img src="images/solved.png" loading="lazy" alt="Maze-solver, vyřešené bludiště" data-en-alt="Maze-solver, solved maze">
             </div>
-        </div>
+        </section>
 
+        <section class="wrap section" id="skills" aria-labelledby="h-skills">
+            <p class="num">02</p>
+            <h2 id="h-skills" data-en="What I do">Co umím</h2>
 
-        <div class="center mycolumn-1">
+            <div class="grid">
+                <article class="area">
+                    <h3 data-en="Mobile apps">Mobilní aplikace</h3>
+                    <p data-en="Cross-platform apps for iOS and Android in Flutter, with Firebase for login, push and crash reports. I take them all the way to App Store and Google Play releases.">Multiplatformní aplikace pro iOS a Android ve Flutteru, s Firebase pro přihlášení, push notifikace a hlášení pádů. Dovedu je až k vydání v App Store a Google Play.</p>
+                    <p class="stack">Flutter · Dart · Firebase · App Store · Google Play</p>
+                </article>
+                <article class="area">
+                    <h3 data-en="Backend and cloud">Backend a cloud</h3>
+                    <p data-en="APIs in ASP.NET Core with a PostgreSQL database, realtime features over SignalR and Firebase authentication. I package it in Docker, run it on Kubernetes and harden it for security.">API v ASP.NET Core s databází PostgreSQL, funkce v reálném čase přes SignalR a přihlášení přes Firebase. Zabalím do Dockeru, provozuju na Kubernetes a zabezpečuju.</p>
+                    <p class="stack">C# · ASP.NET Core · EF Core · PostgreSQL · SignalR · Docker · Kubernetes (GKE)</p>
+                </article>
+                <article class="area">
+                    <h3 data-en="AI agents and automation">AI agenti a automatizace</h3>
+                    <p data-en="Multi-agent systems and LLM workflows that take over repetitive work: code, review, releases, content. Including local models for data that must not go to the cloud.">Multi-agentní systémy a LLM workflow, které přebírají opakující se práci: kód, review, vydání, obsah. Včetně lokálních modelů pro data, která nesmí do cloudu.</p>
+                    <p class="stack">Claude Code · multi-agent systems · LLM workflows · local LLMs</p>
+                </article>
+                <article class="area">
+                    <h3 data-en="Web and e-shops">Web a e-shopy</h3>
+                    <p data-en="Fast websites and online shops with payments and fulfilment connected: Stripe payments, print-on-demand through Printful, hosting on Cloudflare.">Rychlé weby a e-shopy s propojenou platbou i expedicí: platby přes Stripe, tisk na objednávku přes Printful, hosting na Cloudflare.</p>
+                    <p class="stack">HTML · CSS · JavaScript · React · TypeScript · Cloudflare · Stripe · Printful</p>
+                </article>
+                <article class="area minor">
+                    <h3 data-en="Content and video (extra)">Obsah a video (navíc)</h3>
+                    <p data-en="Instagram reels, video editing and sound for the projects I run.">Instagram reels, střih videa a zvuk pro projekty, které provozuju.</p>
+                </article>
+            </div>
 
-            <section class="knowledge center">
-                <h2>IT Knowladge</h2>
+            <h3 class="minor-h" data-en="Wider tech stack">Další technologie</h3>
+            <ul class="chips big">
+                <li>C# (WPF, Forms)</li><li>SQL</li><li>MS SQL</li><li>Nest.js</li><li>Node.js</li><li>MongoDB</li>
+                <li>Unity 2D</li><li>Unreal Engine 5</li><li>PowerShell</li><li>Shell</li><li>Git</li><li>Photoshop</li><li>Premiere</li>
+            </ul>
+        </section>
 
+        <section class="wrap section" id="about" aria-labelledby="h-about">
+            <p class="num">03</p>
+            <h2 id="h-about" data-en="About me">O mně</h2>
+            <div class="about">
+                <img class="portrait" src="images/myPhoto.webp" width="320" loading="lazy" alt="Oliver Hruban">
                 <div>
-                    <div class="scaleanim">
-                        <h3>C#</h3>
-                        <text>
-                            <p>
-                                I've been working with C# since my second year of high school, and I've developed strong
-                                skills in this language. I'm keen to keep building on this expertise and would prefer to
-                                work with C#. I'm currently at an advanced level.
-                            </p>
-
-                            <p>
-                                You can view my work on my project
-                                portfolio, where I highlight a C# Windows Forms project focused on creating and solving
-                                mazes named <a
-                                    href="https://github.com/oluusis/Maze-solver/tree/main/Maze%20solver%20part%203"
-                                    rel="nofollow" target="_blank">Maze-solver</a>. Incidentally, a similar maze
-                                solver was
-                                the subject of a bachelor's thesis at ČVUT.
-                            </p>
-                        </text>
+                    <p data-en="I am Oliver and I am based in Prague. I have been programming since high school and now I work on my own products and for clients as a freelancer. I like problems that need both creativity and analytical thinking, and I like to see the result in the hands of real users.">Jsem Oliver a žiju v Praze. Programuju od střední školy a dnes pracuju na vlastních produktech i pro klienty jako freelancer. Baví mě problémy, které chtějí kreativitu i analytické myšlení, a výsledek, který skončí v rukou skutečných uživatelů.</p>
+                    <ul class="facts">
+                        <li><strong data-en="Education">Vzdělání</strong>: <a href="https://www.sssvt.cz/" rel="noopener">SSŠVT</a>, <span data-en="school-leaving exam 2024">maturita 2024</span></li>
+                        <li><strong data-en="Experience">Praxe</strong>: <span data-en="internships at Unicorn (30 days, JavaScript, Node.js, MongoDB, React), earlier work with C# and SQL Server, Linux virtualization and freelance ASP.NET APIs">stáže v Unicornu (30 dní, JavaScript, Node.js, MongoDB, React), dříve práce s C# a SQL Serverem, virtualizací na Linuxu a freelance API v ASP.NET</span></li>
+                        <li><strong data-en="Languages">Jazyky</strong>: <span data-en="English B2, German B1">angličtina B2, němčina B1</span></li>
+                    </ul>
+                    <div class="certs">
+                        <img src="images/cyberCertificate.webp" loading="lazy" alt="Certifikát z kybernetické bezpečnosti" data-en-alt="Cybersecurity certificate">
+                        <img src="images/unicornCertificate.webp" loading="lazy" alt="Certifikát ze stáže v Unicornu" data-en-alt="Unicorn internship certificate">
                     </div>
-
-
-                    <div class="scaleanim">
-                        <h3>ASP.NET</h3>
-                        <text>
-                            <p>
-                                During my studies, I worked on development in ASP.NET both as part of school projects
-                                and
-                                for small ones
-                                startup, where I gained practical experience.
-                            </p>
-                            <p>
-                                My final project in school was a property management application called
-                                <a href="https://github.com/oluusis/RealityEstate-ASP-NET" rel="nofollow"
-                                    target="_blank">
-                                    Reality
-                                    Estate
-                                </a>
-                                . This application combined HTML and CSS for the design with ASP.NET for the logic on
-                                the side of server. The app had two parts: a user part where regular users could view
-                                supply and demand, and the administrator, which allowed admins complete management
-                                users, offers, requests and reviews.
-
-
-
-                            </p>
-                        </text>
-                    </div>
-                </div>
-
-
-                <div>
-                    <div class="scaleanim">
-                        <h3>HTML & CSS & JS</h3>
-                        <text>
-                            <p>
-                                I created these web pages using these languages, which I heavily utilized in a
-                                <a href="https://github.com/oluusis/RealityEstate-ASP-NET" rel="nofollow"
-                                    target="_blank">
-                                    Reality
-                                    Estate
-                                </a>
-                                project. I've been working with HTML since spring 2021. We learned HTML and CSS in the
-                                first
-                                year, and now I occasionally use them while working with Nest.Js.
-                            </p>
-                        </text>
-                    </div>
-
-                    <div class="scaleanim">
-                        <h3>SQL & Database</h3>
-                        <text>
-                            <p>
-                                I have a strong background in databases and understand key concepts in database
-                                management.
-                                I learned SQL in my third year and I'm comfortable with everything from simple SQL
-                                scripts
-                                to setting up replication or log shipping. I hope my experience covers a wide range of
-                                database tasks.
-                            </p>
-                        </text>
-                    </div>
-
-
-                </div>
-
-
-                <div>
-                    <div class="scaleanim">
-                        <h3>Game engines</h3>
-                        <text>
-                            <p>
-                                During school, I had some experience with Unity and Unreal Engine 5 (UE5), where I
-                                worked on
-                                a few simple projects. These experiences sparked my interest in game development, and
-                                I'm
-                                currently exploring and learning more about these platforms to build my skills.
-                            </p>
-                        </text>
-                    </div>
-
-                    <div class="scaleanim">
-                        <h3>React.Js & Nest.Js</h3>
-                        <text>
-                            <p>
-                                In my second and third years, I had internships at Unicorn, where I gained a lot of
-                                experience during a combined total of one month. I'm at an intermediate level with
-                                JavaScript, focusing on client-side development with React.js. In my fourth year, I
-                                learned
-                                to use Nest.js along with TypeScript for server-side development.
-                            </p>
-                        </text>
-                    </div>
-                </div>
-
-            </section>
-        </div>
-
-
-        <div class="background" class="center">
-            <div id="likeText" class="toRow mycolumn-1">
-                <div class="scaleanim">
-                    <h4>What I like</h4>
-                    <p>
-                        I enjoy problem-solving and working on programming projects that require creativity and
-                        analytical thinking. I find satisfaction in developing software solutions, especially when they
-                        involve complex challenges that test my skills.
-                    </p>
-                </div>
-                <div class="scaleanim">
-                    <h4>What I am loking for</h4>
-                    <p>
-                        I'm seeking long-term collaborations, fresh experiences, and engaging people to work with. I
-                        value partnerships that promote growth, continuous learning, and exciting projects.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-
-
-
-
-
-        <div class="center">
-            <h2>My photos of some projects <span>(description is on <a href="https://github.com/oluusis"> github</a>
-                    )</span></h2>
-
-            <div>
-
-                <div class="m-2">
-                    <img class="myimg" src="images/generator.png">
-                    <img class="myimg" src="images/solved.png">
-                </div>
-
-                <div>
-                    <img class="myimg" src="images/index.png">
-                    <img class="myimg" src="images/admin.png" </div>
-
-                    <div>
-                        <img class="myimg" src="images/myLinux.webp" alt="">
-                        <img class="myimg" src="images/jumpingGame.webp" alt="">
-                    </div>
-
-                    <div>
-                        <img class="myimg" src="images/myLinux.webp" alt="">
-                        <img class="myimg" src="images/tictactoe.webp" alt="">
-                    </div>
-
                 </div>
             </div>
+        </section>
 
-            <div class="center mycolumn-2">
-
-                <section class="center ">
-                    <h2>IT Experiences</h2>
-
-
-                    <div class="scaleanim">
-                        <p>
-                            I worked at SWproducts s.r.o., where my primary focus was on C#. I also worked with
-                            Microsoft
-                            SQL Server for database management. In the area of web technologies, I used HTML, CSS,
-                            ASP.NET,
-                            and JavaScript.
-                        </p>
-
-                        <p>
-                            At AppOnFly, I gained experience with Linux, specifically in configuring virtualization.
-                            This
-                            role required a strong understanding of server management and virtualization technologies.
-                        </p>
-
-                        <p>In my second and third years, I completed a 30-day internship at <a
-                                href="https://www.plus4u.net/cs/products">Unicorn</a>, where I learned how a
-                            large software company operates. During this time, I gained experience with JavaScript, as
-                            well
-                            as foundational knowledge in Node.js, MongoDB, React, and Insomnia.
-                        </p>
-
-                        <p>
-                            Additionally, I have experience in freelance projects. I worked with ASP.NET, developed
-                            APIs,
-                            and managed custom projects, leveraging my web development skills.
-                        </p>
-
-                    </div>
-
-                </section>
-            </div>
-
-            <div class="center">
-                <img class="myimg" src="images/cyberCertificate.webp" alt="">
-                <img class="myimg" src="images/unicornCertificate.webp" alt="">
-
-            </div>
-
+        <section class="wrap section" id="contact" aria-labelledby="h-contact">
+            <p class="num">04</p>
+            <h2 id="h-contact" data-en="Contact">Kontakt</h2>
+            <p class="intro" data-en="Have a project or an idea? Write or call.">Máte projekt nebo nápad? Napište nebo zavolejte.</p>
+            <dl class="contact">
+                <dt>E-mail</dt><dd><a href="mailto:oliver.hruban@gmail.com">oliver.hruban@gmail.com</a></dd>
+                <dt data-en="Phone">Telefon</dt><dd><a href="tel:+420604535446">+420&nbsp;604&nbsp;535&nbsp;446</a></dd>
+                <dt>LinkedIn</dt><dd><a href="https://cz.linkedin.com/in/oliver-hruban-002394227" rel="noopener">Oliver Hruban</a></dd>
+                <dt>GitHub</dt><dd><a href="https://github.com/oluusis" rel="noopener">github.com/oluusis</a></dd>
+                <dt>IČO</dt><dd><!-- TODO Brokie: IČO --><span class="todo">doplnit</span></dd>
+            </dl>
+        </section>
     </main>
 
-    <footer class="center">
-        Made by Oliver Hruban
+    <footer class="wrap foot">
+        <span>© Oliver Hruban</span>
+        <span data-en="Praha · available for projects">Praha · dostupný pro projekty</span>
     </footer>
-</body>
 
-<script src="script.js"></script>
+    <script src="script.js"></script>
+</body>
 
 </html>
