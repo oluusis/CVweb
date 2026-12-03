@@ -5,216 +5,109 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oliver Hruban | vývojář aplikací, backendu a AI | Praha</title>
-    <meta name="description" content="Freelance vývojář z Prahy: mobilní aplikace ve Flutteru, backend v ASP.NET Core, e-shopy a AI automatizace. Merit Friends je v App Store a Google Play. Dostupný pro nové zakázky.">
+    <meta name="description" content="Freelance vývojář z Prahy: mobilní aplikace, bezpečný backend, e-shopy a AI nástroje. Merit Friends je v App Store a Google Play. Dostupný pro nové projekty.">
     <meta name="author" content="Oliver Hruban">
-    <meta name="theme-color" content="#212121">
+    <meta name="theme-color" content="#14161a">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Oliver Hruban | vývojář mobilních aplikací, backendu a AI automatizací">
-    <meta property="og:description" content="Flutter, ASP.NET Core, e-shopy a AI agenti. Merit Friends je v App Store a Google Play. Praha, dostupný pro projekty.">
+    <meta property="og:title" content="Oliver Hruban | vývojář aplikací, backendu a AI">
+    <meta property="og:description" content="Mobilní aplikace, bezpečný backend, e-shopy a AI nástroje. Praha, dostupný pro projekty.">
     <meta property="og:image" content="images/merit-friends-screen-friends.webp">
     <meta property="og:locale" content="cs_CZ">
     <meta property="og:locale:alternate" content="en_US">
     <meta name="twitter:card" content="summary">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff8c00'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='700' fill='white' text-anchor='middle'%3EOH%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
-        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
 </head>
 
 <body>
     <a class="skip" href="#main" data-en="Skip to content">Přeskočit na obsah</a>
 
-    <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3 ">
-
-            <div class="container-fluid navigation-bar header">
-
-                <div>
-                    <div class="flex-column">
-                        <div id="logo">
-                            <a class="navbar-brand" href="#top"><strong>Oliver Hruban</strong></a>
-                        </div>
-                        <div class="padLeft mt-2">
-                            <p class="line-1 anim-typewriter" data-en="App & backend developer">Vývojář aplikací a backendu</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="navlinks">
-                    <a class="text-dark" href="#top">
-                        <h6 data-en="Profile">Profil</h6>
-                    </a>
-                    <h6 aria-hidden="true">/</h6>
-                    <a class="text-dark" href="#projects">
-                        <h6 data-en="Projects">Projekty</h6>
-                    </a>
-                    <h6 aria-hidden="true">/</h6>
-                    <a class="text-dark" href="#contact">
-                        <h6 data-en="Contact">Kontakt</h6>
-                    </a>
-                    <div class="lang" role="group" aria-label="Jazyk / Language">
-                        <button type="button" data-lang="cs" aria-pressed="true">CZ</button>
-                        <button type="button" data-lang="en" aria-pressed="false">EN</button>
-                    </div>
-                </div>
-
+    <header class="topbar">
+        <div class="wrap bar">
+            <div class="brand">
+                <a id="logo" href="#top">Oliver Hruban</a>
+                <p class="typed" data-en="App & backend developer">Vývojář aplikací a backendu</p>
             </div>
-        </nav>
+            <nav class="nav" aria-label="Navigace">
+                <a href="#skills" data-en="Skills">Dovednosti</a>
+                <a href="#projects" data-en="Projects">Projekty</a>
+                <a href="#about" data-en="About">O mně</a>
+                <a href="#contact" data-en="Contact">Kontakt</a>
+                <div class="lang" role="group" aria-label="Jazyk / Language">
+                    <button type="button" data-lang="cs" aria-pressed="true">CZ</button>
+                    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+            </nav>
+        </div>
     </header>
 
     <main id="main">
-        <div class="firstblock" id="top">
+        <section class="hero wrap" id="top">
+            <h1 class="sr-only">Oliver Hruban</h1>
 
-            <div>
-
-                <section class="scaleanim">
-                    <h2 class="status-line" data-en='this.status = "Available for projects";'>this.status = "Dostupný pro projekty";</h2>
-
-                    <div>
-                        <p data-en="I am a freelance developer in <strong>Prague</strong>. I build <strong>mobile apps, backends and AI automations</strong>. Below is what I can do and what I have worked on.">
-                            Jsem freelance vývojář z <strong>Prahy</strong>. Dělám <strong>mobilní aplikace, backendy a AI automatizace</strong>. Níže je, co umím a na čem jsem pracoval.
-                        </p>
-                        <p data-en="If you have a project or an idea, write to me.">
-                            Pokud máte projekt nebo nápad, napište mi.
-                        </p>
-                    </div>
-                </section>
-
-                <table id="contact" class="scaleanim">
-                    <caption class="sr-only" data-en="Contact and basic information">Kontakt a základní informace</caption>
-                    <tbody>
-                    <tr>
-                        <td>E-mail</td>
-                        <td><strong><a href="mailto:oliver.hruban@gmail.com">oliver.hruban@gmail.com</a></strong></td>
-                    </tr>
-
-                    <tr>
-                        <td data-en="Phone">Telefon</td>
-                        <td><strong><a href="tel:+420604535446">+420&nbsp;604&nbsp;535&nbsp;446</a></strong></td>
-                    </tr>
-
-                    <tr>
-                        <td data-en="Company ID (IČO)">IČO</td>
-                        <td><strong>21821844</strong> <span data-en="(self-employed)">(OSVČ)</span></td>
-                    </tr>
-
-                    <tr>
-                        <td data-en="High School">Střední škola</td>
-                        <td>
-                            <strong>
-                                <a href="https://www.sssvt.cz/">SSŠVT</a>
-                            </strong> <span data-en="(school-leaving exam 2024)">(maturita 2024)</span>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td data-en="Foreign languages">Jazyky</td>
-                        <td><strong data-en="English B2, German B1">angličtina B2, němčina B1</strong></td>
-                    </tr>
-
-                    <tr>
-                        <td data-en="Stack">Technologie</td>
-                        <td>
-                            <ul class="stacklist">
-                                <li>Flutter, Dart, Firebase</li>
-                                <li>C#, ASP.NET Core, EF Core</li>
-                                <li>PostgreSQL, SQL, MS SQL</li>
-                                <li>Docker, Kubernetes</li>
-                                <li>JS, TS, React, Nest.js</li>
-                                <li>Claude Code, LLM workflows</li>
-                            </ul>
-                        </td>
-                    </tr>
-
-                    <tr>
-                        <td>GitHub</td>
-                        <td><strong><a href="https://github.com/oluusis" rel="noopener">github.com/oluusis</a></strong></td>
-                    </tr>
-
-                    <tr>
-                        <td>LinkedIn</td>
-                        <td>
-                            <strong>
-                                <a href="https://cz.linkedin.com/in/oliver-hruban-002394227" rel="noopener">Oliver Hruban</a>
-                            </strong>
-                        </td>
-                    </tr>
-                    </tbody>
-                </table>
+            <div class="window">
+                <div class="titlebar" aria-hidden="true"><i></i><i></i><i></i><span class="tab">oliver.ts</span></div>
+                <div class="code" role="group" aria-label="Profil">
+                    <div class="ln"><span class="tx"><b class="kw">const</b> <b class="var">oliver</b> <b class="pu">=</b> <b class="pu">{</b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">name</b><b class="pu">:</b> <b class="str">"Oliver Hruban"</b><b class="pu">,</b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">role</b><b class="pu">:</b> <b class="str">"<span data-en="App, backend and AI developer">Vývojář aplikací, backendu a AI</span>"</b><b class="pu">,</b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">location</b><b class="pu">:</b> <b class="str">"<span data-en="Prague">Praha</span>"</b><b class="pu">,</b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">status</b><b class="pu">:</b> <b class="str">"<span data-en="Available for projects">Dostupný pro projekty</span>"</b><b class="pu">,</b><span class="caret" aria-hidden="true"></span></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">ico</b><b class="pu">:</b> <b class="num">21821844</b><b class="pu">,</b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">email</b><b class="pu">:</b> <a class="str" href="mailto:oliver.hruban@gmail.com">"oliver.hruban@gmail.com"</a><b class="pu">,</b></span></div>
+                    <div class="ln"><span class="tx"><b class="pu">};</b></span></div>
+                </div>
+                <p class="cta">
+                    <a class="btn primary" href="mailto:oliver.hruban@gmail.com" data-en="Write me">Napište mi</a>
+                    <a class="btn" href="https://cz.linkedin.com/in/oliver-hruban-002394227" rel="noopener">LinkedIn</a>
+                    <a class="btn" href="https://github.com/oluusis" rel="noopener">GitHub</a>
+                </p>
             </div>
 
-            <div>
-                <img id="portraitImg" src="images/myPhoto.webp" alt="Oliver Hruban">
+            <div class="portrait">
+                <img id="portraitImg" src="images/myPhoto.webp" width="320" height="320" alt="Oliver Hruban">
             </div>
-        </div>
-
-        <section class="sec" id="skills" aria-labelledby="h-skills">
-            <h2 class="code" id="h-skills"><span class="obj">oliver.</span>skills <span class="comment" data-en="// what I do">// co umím</span></h2>
-
-            <dl class="skills">
-                <div class="skill reveal">
-                    <dt>mobile</dt>
-                    <dd>
-                        <p data-en="Apps for iOS and Android in Flutter. I took Merit Friends through to the App Store and Google Play and I handle its releases.">Aplikace pro iOS a Android ve Flutteru. Merit Friends jsem dotáhl do App Store a Google Play a řeším i jeho vydávání.</p>
-                        <p class="stack">Flutter · Dart · Firebase auth, push, crash reports</p>
-                    </dd>
-                </div>
-                <div class="skill reveal">
-                    <dt>backend</dt>
-                    <dd>
-                        <p data-en="APIs in ASP.NET Core on PostgreSQL, chat over SignalR, login through Firebase. I pack it into Docker and run it on Kubernetes.">API v ASP.NET Core nad PostgreSQL, chat přes SignalR, přihlášení přes Firebase. Balím do Dockeru a provozuju na Kubernetes.</p>
-                        <p class="stack">C# · ASP.NET Core · EF Core · PostgreSQL · SignalR · Docker · GKE</p>
-                    </dd>
-                </div>
-                <div class="skill reveal">
-                    <dt>ai</dt>
-                    <dd>
-                        <p data-en="I use AI agents as tools for review, tests and release prep, on Claude, Grok and local models. I keep architecture and final review for myself. Anything private goes to a local model.">AI agenty používám jako nástroje na review, testy a přípravu vydání, na Claude, Grok a lokálních modelech. Architekturu a finální review nechávám sobě. Co je soukromé, jde na lokální model.</p>
-                        <p class="stack" data-en="Claude Code · security audit · penetration testing · local LLM">Claude Code · security audit · penetrační testy · lokální LLM</p>
-                    </dd>
-                </div>
-                <div class="skill reveal">
-                    <dt>web</dt>
-                    <dd>
-                        <p data-en="Websites and e-shops: Stripe payments, printing through Printful, hosting on Cloudflare.">Weby a e-shopy: platby přes Stripe, tisk přes Printful, hosting na Cloudflare.</p>
-                        <p class="stack">HTML · CSS · JavaScript · React · TypeScript · Cloudflare · Stripe</p>
-                    </dd>
-                </div>
-                <div class="skill reveal">
-                    <dt>video</dt>
-                    <dd>
-                        <p data-en="Outside of code: Instagram reels, editing and sound for my own projects.">Mimo kód: Instagram reels, střih a zvuk pro vlastní projekty.</p>
-                    </dd>
-                </div>
-                <div class="skill reveal">
-                    <dt>older</dt>
-                    <dd>
-                        <p class="stack">C# (WPF, Forms) · SQL, MS SQL · Nest.js · Node.js · MongoDB · Unity 2D · Unreal Engine 5 · PowerShell · Git · Photoshop · Premiere</p>
-                    </dd>
-                </div>
-            </dl>
         </section>
 
-        <div class="band">
-            <p class="reveal" data-en="I like it when someone downloads my app and uses it. I am looking for projects that can be built on for a long time.">Baví mě, když si moji aplikaci někdo stáhne a používá ji. Hledám projekty, na kterých se dá dlouho stavět.</p>
-        </div>
+        <section class="wrap sec" id="skills" aria-labelledby="h-skills">
+            <h2 class="head" id="h-skills"><span class="obj">oliver.</span>skills <span class="comment" data-en="// what I do">// co umím</span></h2>
 
-        <section class="sec" id="projects" aria-labelledby="h-projects">
-            <h2 class="code" id="h-projects"><span class="obj">oliver.</span>projects[] <span class="comment" data-en="// what I have built">// co jsem postavil</span></h2>
+            <div class="window flat">
+                <div class="code reveal">
+                    <div class="ln"><span class="tx"><b class="kw">const</b> <b class="var">skills</b> <b class="pu">=</b> <b class="pu">{</b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">mobile</b><b class="pu">:</b> <b class="str">"<span data-en="Apps for iOS and Android, from idea to the stores">Aplikace pro iOS a Android, od nápadu po obchody</span>"</b><b class="pu">,</b></span></div>
+                    <div class="ln"><span class="tx ind tags"><b class="cm">// Flutter · Dart · Firebase</b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">backend</b><b class="pu">:</b> <b class="str">"<span data-en="Secure, scalable APIs and cloud">Bezpečné a škálovatelné API a cloud</span>"</b><b class="pu">,</b></span></div>
+                    <div class="ln"><span class="tx ind tags"><b class="cm">// ASP.NET Core · PostgreSQL · Kubernetes</b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">ai</b><b class="pu">:</b> <b class="str">"<span data-en="My own AI tools that speed up development and guard quality">Vlastní AI nástroje, které zrychlují vývoj a hlídají kvalitu</span>"</b><b class="pu">,</b></span></div>
+                    <div class="ln"><span class="tx ind tags"><b class="cm">// Claude Code · <span data-en="local LLMs · security testing">lokální LLM · bezpečnostní testy</span></b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">web</b><b class="pu">:</b> <b class="str">"<span data-en="Websites and online shops with payments">Weby a e-shopy s platbami</span>"</b><b class="pu">,</b></span></div>
+                    <div class="ln"><span class="tx ind tags"><b class="cm">// HTML · CSS · JavaScript · React · TypeScript · Stripe</b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">video</b><b class="pu">:</b> <b class="str">"<span data-en="Editing and sound for my own projects">Střih a zvuk pro vlastní projekty</span>"</b><b class="pu">,</b></span></div>
+                    <div class="ln"><span class="tx ind"><b class="key">earlier</b><b class="pu">:</b> <b class="pu">[</b><b class="str">"C#"</b><b class="pu">,</b> <b class="str">"WPF"</b><b class="pu">,</b> <b class="str">"SQL"</b><b class="pu">,</b> <b class="str">"Nest.js"</b><b class="pu">,</b> <b class="str">"Unity"</b><b class="pu">,</b> <b class="str">"UE5"</b><b class="pu">]</b></span></div>
+                    <div class="ln"><span class="tx"><b class="pu">};</b></span></div>
+                </div>
+            </div>
+        </section>
+
+        <p class="quote wrap reveal" data-en="// I like it when someone downloads my app and uses it.">// Baví mě, když si moji aplikaci někdo stáhne a používá ji.</p>
+
+        <section class="wrap sec" id="projects" aria-labelledby="h-projects">
+            <h2 class="head" id="h-projects"><span class="obj">oliver.</span>projects<span class="pu">[]</span> <span class="comment" data-en="// what I have built">// co jsem postavil</span></h2>
 
             <article class="mf reveal">
-                <div class="shots">
-                    <img src="images/merit-friends-screen-friends.webp" width="456" height="990" loading="lazy"
-                        alt="Obrazovka aplikace Merit Friends se seznamem přátel" data-en-alt="Merit Friends app screen with a list of friends">
-                    <img src="images/merit-friends-screen-profile.webp" width="456" height="990" loading="lazy"
-                        alt="Obrazovka aplikace Merit Friends s profilem" data-en-alt="Merit Friends app screen with a profile">
+                <div class="phones">
+                    <div class="phone"><img src="images/merit-friends-screen-friends.webp" width="456" height="990" loading="lazy"
+                            alt="Obrazovka aplikace Merit Friends se seznamem přátel" data-en-alt="Merit Friends app screen with a list of friends"></div>
+                    <div class="phone second"><img src="images/merit-friends-screen-profile.webp" width="456" height="990" loading="lazy"
+                            alt="Obrazovka aplikace Merit Friends s profilem" data-en-alt="Merit Friends app screen with a profile"></div>
                 </div>
                 <div class="mf-text">
-                    <p class="label">// iOS · Android · web</p>
+                    <p class="label">// iOS · Android</p>
                     <h3>Merit Friends</h3>
-                    <p data-en="An app that matches people by shared interests and lets them chat. It runs in Flutter on iOS, Android and the web. I do the app, the backend and the releases.">Aplikace, která páruje lidi podle společných zájmů a nechá je psát si. Běží ve Flutteru na iOS, Androidu i webu. Dělám aplikaci, backend i vydávání verzí.</p>
+                    <p data-en="A mobile app in production on iOS and Android. I built all of it: the app, the backend and the releases.">Mobilní aplikace v produkci na iOS i Androidu. Postavil jsem ji celou: aplikaci, backend i vydávání verzí.</p>
                     <!-- TODO Brokie: number (users / downloads / ratings) -->
-                    <p class="stack">Flutter · Firebase · CI/CD</p>
+                    <ul class="tags"><li>Flutter</li><li>Firebase</li><li>iOS</li><li>Android</li></ul>
                     <p class="links">
                         <a href="https://meritfriends.com" rel="noopener">meritfriends.com</a>
                         <a href="https://apps.apple.com/cz/app/merit-friends-match-chat-meet/id6744964787" rel="noopener">App Store</a>
@@ -223,81 +116,98 @@
                 </div>
             </article>
 
-            <div class="duo">
-                <article class="api reveal">
+            <div class="trio">
+                <article class="pane reveal">
+                    <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6.500 17-15 21C15.500 39 9 32 9 22V11z"/><path d="M17 24l5 5 9-10"/></svg>
                     <p class="label">// backend</p>
                     <h3>Merit Friends API</h3>
-                    <p data-en="The backend of Merit Friends: REST API and chat. Login goes through Firebase, the service runs on Google Kubernetes Engine.">Backend pro Merit Friends: REST API a chat. Přihlášení jde přes Firebase, služba běží na Google Kubernetes Engine.</p>
+                    <p data-en="A secure, scalable backend for the Merit Friends app.">Bezpečný a škálovatelný backend pro aplikaci Merit Friends.</p>
                     <p class="audit" data-en="Security-audited and penetration-tested.">Prošlo bezpečnostním auditem a penetračními testy.</p>
                     <!-- TODO Brokie: number (requests, uptime, users) -->
-                    <pre class="diagram">client → load balancer → ASP.NET Core pods → PostgreSQL
-                                    ├─ SignalR  (chat)
-                                    └─ Firebase (auth)</pre>
+                    <ul class="tags"><li>ASP.NET Core</li><li>PostgreSQL</li><li>Kubernetes</li></ul>
                 </article>
 
-                <article class="trad reveal">
+                <article class="pane reveal">
+                    <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16h28l-2 26H12z"/><path d="M17 16a7 7 0 0114 0"/></svg>
                     <p class="label">// e-shop</p>
                     <h3>Trad Bohemia</h3>
-                    <p class="flow">Stripe Checkout → webhook → Printful → <span data-en="print and shipping">tisk a expedice</span></p>
-                    <p data-en="My own clothing shop on Cloudflare Pages. Two small server functions, no database and no stock. Stripe takes the payment, a signed webhook creates the order at Printful, and Printful prints and ships it.">Vlastní e-shop s oblečením na Cloudflare Pages. Dvě malé serverové funkce, žádná databáze a žádný sklad. Platbu vezme Stripe, podepsaný webhook založí objednávku v Printful a ten ji vytiskne a odešle.</p>
+                    <p data-en="My own online shop with online payments and print-on-demand.">Vlastní e-shop s online platbami a tiskem na objednávku.</p>
+                    <ul class="tags"><li>Cloudflare</li><li>Stripe</li><li>Printful</li></ul>
+                </article>
+
+                <article class="pane wide reveal">
+                    <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="24" r="4"/><circle cx="38" cy="10" r="4"/><circle cx="38" cy="38" r="4"/><circle cx="24" cy="24" r="5"/><path d="M14 24h5M28 22l7-9M28 26l7 9"/></svg>
+                    <div>
+                        <p class="label" data-en="// AI in development">// AI ve vývoji</p>
+                        <h3 data-en="AI in my workflow">AI ve vývoji</h3>
+                        <p data-en="My own AI tooling for review, testing and security lets me ship faster without lowering quality. Architecture and final decisions stay with me.">Vlastní AI nástroje na review, testy a bezpečnost mi umožňují vydávat rychleji bez slevy z kvality. Architekturu a rozhodnutí si nechávám sám.</p>
+                        <ul class="tags"><li>Claude Code</li><li>security audit</li><li data-en="penetration testing">penetrační testy</li><li data-en="local LLM">lokální LLM</li></ul>
+                    </div>
                 </article>
             </div>
-
-            <article class="agents reveal">
-                <p class="label" data-en="// AI in development">// AI ve vývoji</p>
-                <h3 data-en="AI in my workflow">AI ve vývoji</h3>
-                <p class="flow" data-en="My own tooling for review, testing and security">Vlastní nástroje na review, testy a bezpečnost</p>
-                <p data-en="I do the architecture, design and final review myself. I built AI agents as tools for the routine work: code review, bug hunting, tests and release prep. With them I ran a security audit and penetration tests on the Merit Friends API and fixed what they found. Every change goes through tests and a testing environment before production. Private data is processed only locally.">Architekturu, návrh a finální review dělám sám. AI agenty jsem si postavil jako nástroje na rutinu: code review, hledání chyb, testy a přípravu vydání. Na Merit Friends API jsem s nimi udělal bezpečnostní audit a penetrační testy a nalezené problémy opravil. Každá změna projde testy a testovacím prostředím, než jde do produkce. Soukromá data zpracovávám jen lokálně.</p>
-                <p class="stack" data-en="Claude Code · security audit · penetration testing · CI/CD · local LLM">Claude Code · security audit · penetrační testy · CI/CD · lokální LLM</p>
-            </article>
 
             <h3 class="label older-h" data-en="// earlier and school projects">// starší a školní projekty</h3>
             <div class="older reveal">
                 <a href="https://github.com/oluusis/Maze-solver/tree/main/Maze%20solver%20part%203" rel="noopener">
                     <img src="images/solved.png" width="400" height="300" loading="lazy" alt="Maze-solver, vyřešené bludiště" data-en-alt="Maze-solver, solved maze">
-                    <span>Maze-solver <small data-en="C# Windows Forms, generates and solves mazes">C# Windows Forms, generuje a řeší bludiště</small></span>
+                    <span>Maze-solver <small>C# · WinForms</small></span>
                 </a>
                 <a href="https://github.com/oluusis/RealityEstate-ASP-NET" rel="noopener">
                     <img src="images/index.png" width="400" height="300" loading="lazy" alt="Reality Estate, úvodní stránka" data-en-alt="Reality Estate, home page">
-                    <span>Reality Estate <small data-en="ASP.NET, offers and requests for property">ASP.NET, nabídky a poptávky nemovitostí</small></span>
+                    <span>Reality Estate <small>ASP.NET</small></span>
                 </a>
                 <a href="https://github.com/oluusis/RealityEstate-ASP-NET" rel="noopener">
                     <img src="images/admin.png" width="400" height="300" loading="lazy" alt="Reality Estate, administrace" data-en-alt="Reality Estate, admin">
-                    <span><span data-en="Reality Estate admin">Reality Estate, administrace</span> <small data-en="users, offers, reviews">uživatelé, nabídky, recenze</small></span>
-                </a>
-                <a href="https://github.com/oluusis/Maze-solver/tree/main/Maze%20solver%20part%203" rel="noopener">
-                    <img src="images/generator.png" width="400" height="300" loading="lazy" alt="Maze-solver, generátor bludiště" data-en-alt="Maze-solver, maze generator">
-                    <span><span data-en="Maze generator">Generátor bludiště</span> <small>C#, WinForms</small></span>
+                    <span><span data-en="Reality Estate admin">Reality Estate, administrace</span> <small>ASP.NET</small></span>
                 </a>
             </div>
         </section>
 
-        <section class="sec" id="about" aria-labelledby="h-about">
-            <h2 class="code" id="h-about"><span class="comment" data-en="// about me">// o mně</span></h2>
+        <section class="wrap sec" id="about" aria-labelledby="h-about">
+            <h2 class="head" id="h-about"><span class="obj">oliver.</span>about <span class="comment" data-en="// about me">// o mně</span></h2>
 
             <div class="about">
-                <ol class="gitlog">
-                    <li class="reveal"><time>2026</time> <span data-en="Self-employed, IČO 21821844">OSVČ, IČO 21821844</span></li>
-                    <li class="reveal"><time>2025</time> <span data-en="Merit Friends and its API in production">Merit Friends a jeho API v provozu</span></li>
-                    <li class="reveal"><time>2024</time> <span data-en="School-leaving exam at SSŠVT">Maturita na SSŠVT</span></li>
-                    <li class="reveal"><time>2022–2023</time> <span data-en="Two internships at <a href='https://www.plus4u.net/cs/products'>Unicorn</a>, 30 days in total: JavaScript, Node.js, MongoDB, React">Dvě stáže v <a href="https://www.plus4u.net/cs/products">Unicornu</a>, dohromady 30 dní: JavaScript, Node.js, MongoDB, React</span></li>
-                    <li class="reveal"><time>2021</time> <span data-en="First HTML and CSS at school, C# from the second year">První HTML a CSS ve škole, C# od druhého ročníku</span></li>
-                </ol>
+                <div class="window flat">
+                    <div class="titlebar" aria-hidden="true"><i></i><i></i><i></i><span class="tab">git log</span></div>
+                    <ol class="gitlog">
+                        <li class="reveal"><time>2026</time> <span data-en="Freelance, IČO 21821844">Na volné noze, IČO 21821844</span></li>
+                        <li class="reveal"><time>2025</time> <span data-en="Merit Friends and its API in production">Merit Friends a jeho API v provozu</span></li>
+                        <li class="reveal"><time>2024</time> <span data-en="School-leaving exam, SSŠVT">Maturita, SSŠVT</span></li>
+                        <li class="reveal"><time>2022-2023</time> <span data-en="Internships at <a href='https://www.plus4u.net/cs/products'>Unicorn</a>">Stáže v <a href="https://www.plus4u.net/cs/products">Unicornu</a></span></li>
+                        <li class="reveal"><time>2021</time> <span data-en="First lines of code">První řádky kódu</span></li>
+                    </ol>
+                </div>
 
                 <div class="about-side">
-                    <p data-en="I am Oliver, I live in Prague and I have been programming since high school. Before I went freelance I worked with C# and SQL Server, set up virtualization on Linux and wrote ASP.NET APIs for small clients.">Jsem Oliver, žiju v Praze a programuju od střední školy. Než jsem začal na volné noze, pracoval jsem s C# a SQL Serverem, nastavoval virtualizaci na Linuxu a psal API v ASP.NET pro menší klienty.</p>
+                    <p data-en="I am Oliver from Prague. I have been programming since high school. Today I build my own products and take on client projects.">Jsem Oliver z Prahy. Programuju od střední školy. Dnes stavím vlastní produkty a dělám projekty na zakázku.</p>
+                    <p class="langs"><b class="key">languages</b><b class="pu">:</b> <b class="str" data-en='"English B2", "German B1"'>"angličtina B2", "němčina B1"</b></p>
                     <div class="certs">
-                        <img src="images/cyberCertificate.webp" width="160" loading="lazy" alt="Certifikát z kybernetické bezpečnosti" data-en-alt="Cybersecurity certificate">
-                        <img src="images/unicornCertificate.webp" width="160" loading="lazy" alt="Certifikát ze stáže v Unicornu" data-en-alt="Unicorn internship certificate">
+                        <img src="images/cyberCertificate.webp" width="150" loading="lazy" alt="Certifikát z kybernetické bezpečnosti" data-en-alt="Cybersecurity certificate">
+                        <img src="images/unicornCertificate.webp" width="150" loading="lazy" alt="Certifikát ze stáže v Unicornu" data-en-alt="Unicorn internship certificate">
                     </div>
                 </div>
             </div>
         </section>
 
+        <section class="wrap sec" id="contact" aria-labelledby="h-contact">
+            <h2 class="head" id="h-contact"><span class="obj">oliver.</span>contact <span class="comment" data-en="// get in touch">// ozvěte se</span></h2>
+
+            <div class="window flat terminal">
+                <div class="titlebar" aria-hidden="true"><i></i><i></i><i></i><span class="tab">terminal</span></div>
+                <dl class="term">
+                    <dt>email</dt><dd><a href="mailto:oliver.hruban@gmail.com">oliver.hruban@gmail.com</a></dd>
+                    <dt data-en="phone">telefon</dt><dd><a href="tel:+420604535446">+420&nbsp;604&nbsp;535&nbsp;446</a></dd>
+                    <dt>linkedin</dt><dd><a href="https://cz.linkedin.com/in/oliver-hruban-002394227" rel="noopener">Oliver Hruban</a></dd>
+                    <dt>github</dt><dd><a href="https://github.com/oluusis" rel="noopener">github.com/oluusis</a></dd>
+                    <dt data-en="company ID">IČO</dt><dd>21821844</dd>
+                </dl>
+            </div>
+        </section>
     </main>
 
-    <footer class="center">
-        <span>Oliver Hruban · IČO 21821844 · <a href="mailto:oliver.hruban@gmail.com">oliver.hruban@gmail.com</a></span>
+    <footer class="wrap foot">
+        <span>Oliver Hruban · IČO 21821844</span>
+        <span data-en="Prague · available for projects">Praha · dostupný pro projekty</span>
     </footer>
 
     <script src="script.js"></script>
