@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oliver Hruban | CV</title>
+    <style>
+        @page { size: A4; margin: 0; }
+        :root { --orange: #ff8c00; --ink: #1b1d22; --mute: #5b616b; --line: #e3e5e8; --mono: Consolas, "DejaVu Sans Mono", "Courier New", monospace; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html, body { background: #fff; }
+        body { width: 210mm; height: 297mm; overflow: hidden; padding: 13mm 14mm 12mm; font: 10.2pt/1.45 "Segoe UI", Arial, Helvetica, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        a { color: inherit; text-decoration: none; }
+        b { font-weight: 600; }
+
+        header { display: flex; gap: 5mm; align-items: center; padding-bottom: 4mm; border-bottom: 2px solid var(--orange); }
+        header img { width: 33mm; height: 33mm; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 1.2mm solid var(--orange); flex: none; }
+        .who { flex: 1; min-width: 0; }
+        h1 { font-size: 26pt; line-height: 1.1; font-weight: 700; letter-spacing: -.01em; }
+        .role { font: 600 11.5pt var(--mono); color: var(--orange); margin-top: 1mm; }
+        .loc { color: var(--mute); margin-top: .6mm; }
+        .contact { list-style: none; font-size: 9.4pt; line-height: 1.6; text-align: left; flex: none; }
+        .contact span { font-family: var(--mono); color: var(--orange); display: inline-block; width: 22mm; white-space: nowrap; }
+        .contact a { border-bottom: 1px solid var(--line); }
+
+        .cols { display: grid; grid-template-columns: 1fr 66mm; gap: 7mm; margin-top: 6mm; }
+        section { margin-bottom: 6.5mm; }
+        h2 { font: 700 11pt var(--mono); margin-bottom: 2.4mm; padding-bottom: 1mm; border-bottom: 1px solid var(--line); }
+        h2 .o { color: var(--orange); }
+
+        .anchor { font-weight: 600; margin-top: 1mm; }
+        .proj { margin-bottom: 4mm; }
+        .proj h3 { font-size: 10.8pt; font-weight: 700; display: flex; justify-content: space-between; gap: 3mm; align-items: baseline; }
+        .proj h3 small { font: 400 8.6pt var(--mono); color: var(--mute); }
+        .proj p { margin-top: .3mm; }
+        .tech { font: 8.6pt var(--mono); color: var(--mute); margin-top: .6mm; }
+        .tech a, .older a { border-bottom: 1px solid var(--orange); }
+        .older { margin-top: 1mm; }
+
+        .skill { margin-bottom: 3mm; }
+        .skill b { display: block; font: 600 9pt var(--mono); color: var(--orange); }
+        .tags { display: flex; flex-wrap: wrap; gap: 1mm; margin-top: .6mm; }
+        .tags i { font: normal 8.6pt var(--mono); padding: .3mm 1.8mm; border: 1px solid #f2c27f; border-radius: 1.2mm; background: #fff7ec; }
+
+        .log { list-style: none; }
+        .log li { display: grid; grid-template-columns: 10mm 1fr; gap: 1mm; margin-bottom: 1.9mm; line-height: 1.32; }
+        .log time { font: 700 9pt var(--mono); color: var(--orange); }
+        .lang { display: flex; justify-content: space-between; margin-bottom: 1.2mm; }
+        .lang span:last-child { font-family: var(--mono); color: var(--mute); }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="../images/myPhoto.webp" alt="Oliver Hruban">
+        <div class="who">
+            <h1>Oliver Hruban</h1>
+            <p class="role" data-en="Developer & software architect | Flutter & .NET">Vývojář a softwarový architekt | Flutter &amp; .NET</p>
+            <p class="loc" data-en="Prague · remote worldwide">Praha · remote celosvětově</p>
+        </div>
+        <ul class="contact">
+            <li><span>email</span><a href="mailto:oliver.hruban@gmail.com">oliver.hruban@gmail.com</a></li>
+            <li><span data-en="phone">telefon</span><a href="tel:+420604535446">+420 604 535 446</a></li>
+            <li><span>web</span><a href="https://oluusis.github.io/CVweb">oluusis.github.io/CVweb</a></li>
+            <li><span>linkedin</span><a href="https://cz.linkedin.com/in/oliver-hruban-002394227">oliver-hruban-002394227</a></li>
+            <li><span>github</span><a href="https://github.com/oluusis">github.com/oluusis</a></li>
+            <li><span data-en="company ID">IČO</span>21821844</li>
+        </ul>
+    </header>
+
+    <div class="cols">
+        <div class="left">
+            <section>
+                <h2><span class="o">oliver.</span>profile</h2>
+                <p data-en="I build mobile apps, APIs and online shops, from idea to the stores.">Postavím vám mobilní aplikaci, API nebo e-shop. Od nápadu po App Store.</p>
+                <p class="anchor" data-en="3 years of commercial experience (C#/.NET, Flutter)">3 roky komerční praxe (C#/.NET, Flutter)</p>
+            </section>
+
+            <section>
+                <h2><span class="o">oliver.</span>projects<span class="o">[]</span></h2>
+
+                <div class="proj">
+                    <h3>Merit Friends <small>iOS · Android · web</small></h3>
+                    <p data-en="App for finding friends with shared interests, in production on iOS, Android and the web. <b>Co-founder</b>, I lead the app, backend and release work. <b>1,000+</b> downloads, end-to-end encrypted chat, the server never sees message content.">Aplikace pro hledání přátel podle společných zájmů, v produkci na iOS, Androidu i webu. <b>Spoluzakladatel</b>, vedu vývoj aplikace, backendu i vydávání verzí. <b>1&nbsp;000+</b> stažení, end-to-end šifrovaný chat, server obsah zpráv nevidí.</p>
+                    <p class="tech">Flutter · Firebase · E2EE · X25519 · AES-256-GCM · <a href="https://meritfriends.com">meritfriends.com</a></p>
+                </div>
+
+                <div class="proj">
+                    <h3>Merit Friends API <small>backend</small></h3>
+                    <p data-en="A secure, scalable backend for the Merit Friends app. <b>Security audit and penetration tests.</b>">Bezpečný a škálovatelný backend pro aplikaci Merit Friends. <b>Bezpečnostní audit a penetrační testy.</b></p>
+                    <p class="tech">ASP.NET Core · PostgreSQL · Kubernetes</p>
+                </div>
+
+                <div class="proj">
+                    <h3>EndScroll <small>Android · Safari · beta</small></h3>
+                    <p data-en="Instagram without the endless feed: no Reels, suggested posts or ads, only the people you follow. An Android app plus a Safari extension for iPhone and Mac.">Instagram bez nekonečného feedu: bez Reels, doporučených příspěvků a reklam, jen lidé, které sledujete. Android aplikace a rozšíření pro Safari na iPhonu i Macu.</p>
+                    <p class="tech">Kotlin · Android · Safari · JavaScript · <a href="https://endscroll.app">endscroll.app</a></p>
+                </div>
+
+                <div class="proj">
+                    <h3>Trad Bohemia <small>e-shop</small></h3>
+                    <p data-en="An online shop with online payments and print-on-demand.">E-shop s online platbami a tiskem na objednávku.</p>
+                    <p class="tech">Cloudflare · Stripe · Printful</p>
+                </div>
+
+                <div class="proj">
+                    <h3>Bible Warriors <small data-en="game · in development">hra · ve vývoji</small></h3>
+                    <p data-en="An online co-op action RPG for up to 4 players, set in biblical battles.">Online co-op akční RPG pro 4 hráče z biblických bitev.</p>
+                    <p class="tech">Unity · C# · Netcode · co-op · Steam</p>
+                </div>
+
+                <p class="older"><b data-en="Earlier and school projects:">Starší a školní projekty:</b>
+                    <a href="https://github.com/oluusis/Maze-solver/tree/main/Maze%20solver%20part%203">Maze-solver</a> (C#, WinForms),
+                    <a href="https://github.com/oluusis/RealityEstate-ASP-NET"><span data-en="Reality Estate + admin panel">Reality Estate + administrace</span></a> (ASP.NET),
+                    <a href="https://github.com/oluusis/Chess"><span data-en="Chess">Šachy</span></a> (C#).</p>
+            </section>
+        </div>
+
+        <div class="right">
+            <section>
+                <h2><span class="o">oliver.</span>skills</h2>
+                <div class="skill"><b>mobile</b><div class="tags"><i>Flutter</i><i>Dart</i><i>Swift</i><i>Kotlin</i></div></div>
+                <div class="skill"><b>backend / cloud</b><div class="tags"><i>ASP.NET Core</i><i>C#</i><i>PostgreSQL</i><i>MySQL</i><i>Kubernetes</i><i>CI/CD</i></div></div>
+                <div class="skill"><b>web</b><div class="tags"><i>HTML</i><i>CSS</i><i>JavaScript</i><i>React</i><i>TypeScript</i><i>Stripe</i></div></div>
+                <div class="skill"><b>ai / security</b><div class="tags"><i>Claude Code</i><i data-en="local LLMs">lokální LLM</i><i data-en="security testing">bezpečnostní testy</i></div></div>
+            </section>
+
+            <section>
+                <h2><span class="o">oliver.</span>experience</h2>
+                <ol class="log">
+                    <li><time>2026</time> <span data-en="Freelance, remote for clients worldwide">Na volné noze, remote pro klienty po celém světě</span></li>
+                    <li><time>2025</time> <span data-en="Co-founder, Merit Friends">Co-Founder, Merit Friends</span></li>
+                    <li><time>2024</time> <span data-en="Charles University, IT studies">Univerzita Karlova, studium IT</span></li>
+                    <li><time>2024</time> <span data-en="C#/ASP.NET developer, ICNET s.r.o.">C#/ASP.NET developer, ICNET s.r.o.</span></li>
+                    <li><time>2024</time> <span data-en="Software engineer, AppOnFly">Softwarový inženýr, AppOnFly</span></li>
+                    <li><time>2024</time> <span data-en="Junior software engineer, SWproducts s.r.o.">Junior softwarový inženýr, SWproducts s.r.o.</span></li>
+                    <li><time>2023</time> <span data-en="Unicorn internship, <a href='https://oluusis.github.io/CVweb/images/unicornCertificate.webp'>certificate</a>">Stáž Unicorn, <a href="https://oluusis.github.io/CVweb/images/unicornCertificate.webp">certifikát</a></span></li>
+                    <li><time>2022</time> <span data-en="First gigs: IT projects for classmates">První zakázky: IT projekty pro spolužáky</span></li>
+                    <li><time>2020</time> <span data-en="SSŠVT, school-leaving exam in IT/C#">SSŠVT, maturita IT/C#</span></li>
+                    <li><time>2019</time> <span data-en="Building websites">Tvorba webů</span></li>
+                </ol>
+            </section>
+
+            <section>
+                <h2><span class="o">oliver.</span>languages</h2>
+                <div class="lang"><span data-en="Czech">čeština</span><span data-en="native">rodilý</span></div>
+                <div class="lang"><span data-en="English">angličtina</span><span>B2</span></div>
+                <div class="lang"><span data-en="German">němčina</span><span>B1</span></div>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        // ?lang=en swaps the Czech default for the data-en text, same scheme as the site
+        if (new URLSearchParams(location.search).get('lang') === 'en') {
+            document.documentElement.lang = 'en';
+            document.querySelectorAll('[data-en]').forEach(function (el) { el.innerHTML = el.getAttribute('data-en'); });
+        }
+    </script>
+</body>
+
+</html>
