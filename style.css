@@ -209,3 +209,6 @@ p { margin: 0 0 .8rem; }
     .js .reveal { opacity: 1; transform: none; transition: none; }
     * { transition: none !important; }
 }
+
+.anchor { font: 700 .95rem var(--mono); color: var(--orange-soft); }
+.gitlog li a { color: var(--orange-soft); }
