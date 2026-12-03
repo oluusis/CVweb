@@ -7,7 +7,7 @@
     var buttons = document.querySelectorAll('.lang button');
     var titles = {
         cs: document.title,
-        en: 'Oliver Hruban – app, backend and AI developer | Prague'
+        en: 'Oliver Hruban | app, backend and AI developer | Prague'
     };
 
     nodes.forEach(function (el) { el.setAttribute('data-cs', el.innerHTML); });

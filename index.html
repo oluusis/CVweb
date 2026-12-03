@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oliver Hruban – vývojář aplikací, backendu a AI | Praha</title>
-    <meta name="description" content="Freelance vývojář z Prahy: mobilní aplikace ve Flutteru, backend v ASP.NET Core, e-shopy a AI automatizace. Reálné projekty v produkci, dostupný pro nové zakázky.">
+    <title>Oliver Hruban | vývojář aplikací, backendu a AI | Praha</title>
+    <meta name="description" content="Freelance vývojář z Prahy: mobilní aplikace ve Flutteru, backend v ASP.NET Core, e-shopy a AI automatizace. Merit Friends je v App Store a Google Play. Dostupný pro nové zakázky.">
     <meta name="author" content="Oliver Hruban">
     <meta name="theme-color" content="#212121">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Oliver Hruban – vývojář mobilních aplikací, backendu a AI automatizací">
-    <meta property="og:description" content="Flutter, ASP.NET Core, e-shopy a AI agenti. Reálné projekty v produkci. Praha, dostupný pro projekty.">
+    <meta property="og:title" content="Oliver Hruban | vývojář mobilních aplikací, backendu a AI automatizací">
+    <meta property="og:description" content="Flutter, ASP.NET Core, e-shopy a AI agenti. Merit Friends je v App Store a Google Play. Praha, dostupný pro projekty.">
     <meta property="og:image" content="images/merit-friends-screen-friends.webp">
     <meta property="og:locale" content="cs_CZ">
     <meta property="og:locale:alternate" content="en_US">
@@ -68,14 +68,14 @@
             <div>
 
                 <section class="scaleanim">
-                    <h2 data-en='this.status = "Available for projects";'>this.status = "Dostupný pro projekty";</h2>
+                    <h2 class="status-line" data-en='this.status = "Available for projects";'>this.status = "Dostupný pro projekty";</h2>
 
                     <div>
-                        <p data-en="I am a freelance developer in <strong>Prague</strong>. I build <strong>mobile apps, backends and AI automations</strong> and run them in production: from the Flutter app in the stores, through the .NET backend in the cloud, to the agents that automate the routine around them.">
-                            Jsem freelance vývojář z <strong>Prahy</strong>. Stavím <strong>mobilní aplikace, backendy a AI automatizace</strong> a provozuju je v produkci: od Flutter aplikace v obchodech přes .NET backend v cloudu až po agenty, kteří automatizují rutinu kolem nich.
+                        <p data-en="I am a freelance developer in <strong>Prague</strong>. I build <strong>mobile apps, backends and AI automations</strong>. Below is what I can do and what I have worked on.">
+                            Jsem freelance vývojář z <strong>Prahy</strong>. Dělám <strong>mobilní aplikace, backendy a AI automatizace</strong>. Níže je, co umím a na čem jsem pracoval.
                         </p>
-                        <p data-en="Below you will find what I can do and the projects I have built. If you have an idea or a project, get in touch.">
-                            Níže najdete, co všechno umím, a projekty, které jsem postavil. Pokud máte nápad nebo projekt, ozvěte se.
+                        <p data-en="If you have a project or an idea, write to me.">
+                            Pokud máte projekt nebo nápad, napište mi.
                         </p>
                     </div>
                 </section>
@@ -115,7 +115,8 @@
                     <tr>
                         <td data-en="Stack">Technologie</td>
                         <td>
-                            <ul class="stacklist"><li>Flutter, Dart, Firebase</li>
+                            <ul class="stacklist">
+                                <li>Flutter, Dart, Firebase</li>
                                 <li>C#, ASP.NET Core, EF Core</li>
                                 <li>PostgreSQL, SQL, MS SQL</li>
                                 <li>Docker, Kubernetes</li>
@@ -147,202 +148,151 @@
             </div>
         </div>
 
-        <div class="center mycolumn-1" id="skills">
+        <section class="sec" id="skills" aria-labelledby="h-skills">
+            <h2 class="code" id="h-skills"><span class="obj">oliver.</span>skills <span class="comment" data-en="// what I do">// co umím</span></h2>
 
-            <section class="knowledge center">
-                <h2 data-en="What I can do">Co umím</h2>
-
-                <div>
-                    <div class="scaleanim reveal">
-                        <h3 data-en="Mobile apps">Mobilní aplikace</h3>
-                        <div class="txt">
-                            <p data-en="Cross-platform apps for iOS and Android in Flutter, with Firebase for login, push notifications and crash reports. I take them all the way to App Store and Google Play releases.">
-                                Multiplatformní aplikace pro iOS a Android ve Flutteru, s Firebase pro přihlášení, push notifikace a hlášení pádů. Dovedu je až k vydání v App Store a Google Play.
-                            </p>
-                            <p class="stack">Flutter · Dart · Firebase · App Store · Google Play</p>
-                        </div>
-                    </div>
-
-                    <div class="scaleanim reveal">
-                        <h3 data-en="Backend and cloud">Backend a cloud</h3>
-                        <div class="txt">
-                            <p data-en="APIs in ASP.NET Core with a PostgreSQL database, realtime features over SignalR and Firebase authentication. I package it in Docker, run it on Kubernetes and harden it for security.">
-                                API v ASP.NET Core s databází PostgreSQL, funkce v reálném čase přes SignalR a přihlášení přes Firebase. Zabalím do Dockeru, provozuju na Kubernetes a zabezpečuju.
-                            </p>
-                            <p class="stack">C# · ASP.NET Core · EF Core · PostgreSQL · SignalR · Docker · Kubernetes (GKE)</p>
-                        </div>
-                    </div>
+            <dl class="skills">
+                <div class="skill reveal">
+                    <dt>mobile</dt>
+                    <dd>
+                        <p data-en="Apps for iOS and Android in Flutter. I took Merit Friends through to the App Store and Google Play and I handle its releases.">Aplikace pro iOS a Android ve Flutteru. Merit Friends jsem dotáhl do App Store a Google Play a řeším i jeho vydávání.</p>
+                        <p class="stack">Flutter · Dart · Firebase auth, push, crash reports</p>
+                    </dd>
                 </div>
-
-                <div>
-                    <div class="scaleanim reveal">
-                        <h3 data-en="AI agents and automation">AI agenti a automatizace</h3>
-                        <div class="txt">
-                            <p data-en="Multi-agent systems and LLM workflows that take over repetitive work: code, review, releases, content. Including local models for data that must not go to the cloud.">
-                                Multi-agentní systémy a LLM workflow, které přebírají opakující se práci: kód, review, vydání, obsah. Včetně lokálních modelů pro data, která nesmí do cloudu.
-                            </p>
-                            <p class="stack">Claude Code · multi-agent systems · LLM workflows · local LLMs</p>
-                        </div>
-                    </div>
-
-                    <div class="scaleanim reveal">
-                        <h3 data-en="Web and e-shops">Web a e-shopy</h3>
-                        <div class="txt">
-                            <p data-en="Fast websites and online shops with payments and fulfilment connected: Stripe payments, print-on-demand through Printful, hosting on Cloudflare.">
-                                Rychlé weby a e-shopy s propojenou platbou i expedicí: platby přes Stripe, tisk na objednávku přes Printful, hosting na Cloudflare.
-                            </p>
-                            <p class="stack">HTML · CSS · JavaScript · React · TypeScript · Cloudflare · Stripe · Printful</p>
-                        </div>
-                    </div>
+                <div class="skill reveal">
+                    <dt>backend</dt>
+                    <dd>
+                        <p data-en="APIs in ASP.NET Core on PostgreSQL, chat over SignalR, login through Firebase. I pack it into Docker and run it on Kubernetes.">API v ASP.NET Core nad PostgreSQL, chat přes SignalR, přihlášení přes Firebase. Balím do Dockeru a provozuju na Kubernetes.</p>
+                        <p class="stack">C# · ASP.NET Core · EF Core · PostgreSQL · SignalR · Docker · GKE</p>
+                    </dd>
                 </div>
-
-                <div>
-                    <div class="scaleanim reveal">
-                        <h3 data-en="Content and video (extra)">Obsah a video (navíc)</h3>
-                        <div class="txt">
-                            <p data-en="Instagram reels, video editing and sound for the projects I run.">
-                                Instagram reels, střih videa a zvuk pro projekty, které provozuju.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="scaleanim reveal">
-                        <h3 data-en="Wider tech stack">Další technologie</h3>
-                        <div class="txt">
-                            <p data-en="C# (WPF, Forms), SQL and MS SQL, Nest.js, Node.js, MongoDB, Unity 2D, Unreal Engine 5, PowerShell, Shell, Git, Photoshop, Premiere.">
-                                C# (WPF, Forms), SQL a MS SQL, Nest.js, Node.js, MongoDB, Unity 2D, Unreal Engine 5, PowerShell, Shell, Git, Photoshop, Premiere.
-                            </p>
-                        </div>
-                    </div>
+                <div class="skill reveal">
+                    <dt>ai</dt>
+                    <dd>
+                        <p data-en="I use AI agents as tools for review, tests and release prep, on Claude, Grok and local models. I keep architecture and final review for myself. Anything private goes to a local model.">AI agenty používám jako nástroje na review, testy a přípravu vydání, na Claude, Grok a lokálních modelech. Architekturu a finální review nechávám sobě. Co je soukromé, jde na lokální model.</p>
+                        <p class="stack" data-en="Claude Code · security audit · penetration testing · local LLM">Claude Code · security audit · penetrační testy · lokální LLM</p>
+                    </dd>
                 </div>
+                <div class="skill reveal">
+                    <dt>web</dt>
+                    <dd>
+                        <p data-en="Websites and e-shops: Stripe payments, printing through Printful, hosting on Cloudflare.">Weby a e-shopy: platby přes Stripe, tisk přes Printful, hosting na Cloudflare.</p>
+                        <p class="stack">HTML · CSS · JavaScript · React · TypeScript · Cloudflare · Stripe</p>
+                    </dd>
+                </div>
+                <div class="skill reveal">
+                    <dt>video</dt>
+                    <dd>
+                        <p data-en="Outside of code: Instagram reels, editing and sound for my own projects.">Mimo kód: Instagram reels, střih a zvuk pro vlastní projekty.</p>
+                    </dd>
+                </div>
+                <div class="skill reveal">
+                    <dt>older</dt>
+                    <dd>
+                        <p class="stack">C# (WPF, Forms) · SQL, MS SQL · Nest.js · Node.js · MongoDB · Unity 2D · Unreal Engine 5 · PowerShell · Git · Photoshop · Premiere</p>
+                    </dd>
+                </div>
+            </dl>
+        </section>
 
-            </section>
+        <div class="band">
+            <p class="reveal" data-en="I like it when someone downloads my app and uses it. I am looking for projects that can be built on for a long time.">Baví mě, když si moji aplikaci někdo stáhne a používá ji. Hledám projekty, na kterých se dá dlouho stavět.</p>
         </div>
 
-        <div class="background center">
-            <div id="likeText" class="toRow mycolumn-1">
-                <div class="scaleanim reveal">
-                    <h4 data-en="What I like">Co mě baví</h4>
-                    <p data-en="Problems that need both creativity and analytical thinking, and seeing the result in the hands of real users. I like products that run for real, not demos.">
-                        Problémy, které chtějí kreativitu i analytické myšlení, a výsledek v rukou skutečných uživatelů. Baví mě produkty, které opravdu běží, ne ukázky.
+        <section class="sec" id="projects" aria-labelledby="h-projects">
+            <h2 class="code" id="h-projects"><span class="obj">oliver.</span>projects[] <span class="comment" data-en="// what I have built">// co jsem postavil</span></h2>
+
+            <article class="mf reveal">
+                <div class="shots">
+                    <img src="images/merit-friends-screen-friends.webp" width="456" height="990" loading="lazy"
+                        alt="Obrazovka aplikace Merit Friends se seznamem přátel" data-en-alt="Merit Friends app screen with a list of friends">
+                    <img src="images/merit-friends-screen-profile.webp" width="456" height="990" loading="lazy"
+                        alt="Obrazovka aplikace Merit Friends s profilem" data-en-alt="Merit Friends app screen with a profile">
+                </div>
+                <div class="mf-text">
+                    <p class="label">// iOS · Android · web</p>
+                    <h3>Merit Friends</h3>
+                    <p data-en="An app that matches people by shared interests and lets them chat. It runs in Flutter on iOS, Android and the web. I do the app, the backend and the releases.">Aplikace, která páruje lidi podle společných zájmů a nechá je psát si. Běží ve Flutteru na iOS, Androidu i webu. Dělám aplikaci, backend i vydávání verzí.</p>
+                    <!-- TODO Brokie: number (users / downloads / ratings) -->
+                    <p class="stack">Flutter · Firebase · CI/CD</p>
+                    <p class="links">
+                        <a href="https://meritfriends.com" rel="noopener">meritfriends.com</a>
+                        <a href="https://apps.apple.com/cz/app/merit-friends-match-chat-meet/id6744964787" rel="noopener">App Store</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.meritfriends.app" rel="noopener">Google Play</a>
                     </p>
                 </div>
-                <div class="scaleanim reveal">
-                    <h4 data-en="What I am looking for">Co hledám</h4>
-                    <p data-en="Interesting projects and long-term collaboration with people who value quality and want to build something that lasts.">
-                        Zajímavé projekty a dlouhodobou spolupráci s lidmi, kterým záleží na kvalitě a chtějí postavit něco, co vydrží.
-                    </p>
-                </div>
-            </div>
-        </div>
+            </article>
 
-        <div class="center mycolumn-1" id="projects">
-            <h2 data-en="Projects">Projekty</h2>
-            <p class="intro" data-en="Things that really run. I built them and I operate them.">Věci, které opravdu běží. Postavil jsem je a provozuju je.</p>
-
-            <div class="projects">
-                <article class="scaleanim reveal project featured">
-                    <div class="shots">
-                        <img src="images/merit-friends-screen-friends.webp" width="456" height="990" loading="lazy"
-                            alt="Obrazovka aplikace Merit Friends se seznamem přátel" data-en-alt="Merit Friends app screen with a list of friends">
-                        <img src="images/merit-friends-screen-profile.webp" width="456" height="990" loading="lazy"
-                            alt="Obrazovka aplikace Merit Friends s profilem" data-en-alt="Merit Friends app screen with a profile">
-                    </div>
-                    <div>
-                        <h3>Merit Friends</h3>
-                        <p class="tag-line" data-en="Mobile app in production">Mobilní aplikace v produkci</p>
-                        <p data-en="Flutter app for iOS, Android and web that matches people by shared interests and lets them chat. Live on the App Store and Google Play. I handle the app, the backend and the releases.">
-                            Flutter aplikace pro iOS, Android a web, která propojuje lidi podle společných zájmů a umožňuje jim chatovat. Běží v App Store i Google Play. Mám na starosti aplikaci, backend i vydávání verzí.
-                        </p>
-                        <!-- TODO Brokie: number (users / downloads / ratings) -->
-                        <p class="stack">Flutter · Firebase · iOS · Android · CI/CD</p>
-                        <p class="links">
-                            <a href="https://meritfriends.com" rel="noopener">meritfriends.com</a>
-                            <a href="https://apps.apple.com/cz/app/merit-friends-match-chat-meet/id6744964787" rel="noopener">App Store</a>
-                            <a href="https://play.google.com/store/apps/details?id=com.meritfriends.app" rel="noopener">Google Play</a>
-                        </p>
-                    </div>
+            <div class="duo">
+                <article class="api reveal">
+                    <p class="label">// backend</p>
+                    <h3>Merit Friends API</h3>
+                    <p data-en="The backend of Merit Friends: REST API and chat. Login goes through Firebase, the service runs on Google Kubernetes Engine.">Backend pro Merit Friends: REST API a chat. Přihlášení jde přes Firebase, služba běží na Google Kubernetes Engine.</p>
+                    <p class="audit" data-en="Security-audited and penetration-tested.">Prošlo bezpečnostním auditem a penetračními testy.</p>
+                    <!-- TODO Brokie: number (requests, uptime, users) -->
+                    <pre class="diagram">client → load balancer → ASP.NET Core pods → PostgreSQL
+                                    ├─ SignalR  (chat)
+                                    └─ Firebase (auth)</pre>
                 </article>
 
-                <article class="scaleanim reveal project">
-                    <div>
-                        <h3>OFApi</h3>
-                        <p class="tag-line" data-en="Backend of Merit Friends">Backend pro Merit Friends</p>
-                        <p data-en="REST API with realtime chat for the mobile and web clients. Authentication through Firebase, careful handling of personal data, deployed as containers on Google Kubernetes Engine.">
-                            REST API s chatem v reálném čase pro mobilní i webové klienty. Přihlášení přes Firebase, pečlivá práce s osobními údaji, nasazení v kontejnerech na Google Kubernetes Engine.
-                        </p>
-                        <!-- TODO Brokie: number (requests, uptime, users) -->
-                        <p class="stack">ASP.NET Core · C# · EF Core · PostgreSQL · SignalR · Docker · Kubernetes</p>
-                    </div>
-                </article>
-
-                <article class="scaleanim reveal project">
-                    <div>
-                        <h3>Trad Bohemia</h3>
-                        <p class="tag-line" data-en="E-shop with print-on-demand">E-shop s tiskem na objednávku</p>
-                        <p data-en="Own online clothing shop: static pages plus two small server functions on Cloudflare. Stripe Checkout takes the payment, a signed webhook creates the order at Printful, which prints and ships it. No database, no stock.">
-                            Vlastní e-shop s oblečením: statické stránky a dvě malé serverové funkce na Cloudflare. Platbu přijme Stripe Checkout, podepsaný webhook založí objednávku v Printful, který zboží vytiskne a odešle. Bez databáze a bez skladu.
-                        </p>
-                        <p class="stack">Cloudflare Pages · Stripe · Printful · JavaScript</p>
-                    </div>
-                </article>
-
-                <article class="scaleanim reveal project">
-                    <div>
-                        <h3 data-en="Own AI agent team">Vlastní tým AI agentů</h3>
-                        <p class="tag-line" data-en="Multi-agent automation">Multi-agentní automatizace</p>
-                        <p data-en="Orchestrated agents (Claude, Grok, local LLMs) that write code, review it, prepare releases and produce content across my projects. A board tracks every task, changes go through a testing branch before production, and private data stays on my machine.">
-                            Orchestrovaní agenti (Claude, Grok, lokální LLM), kteří napříč mými projekty píšou kód, dělají review, připravují vydání a tvoří obsah. Každý úkol je na boardu, změny jdou přes testovací větev před produkcí a soukromá data zůstávají na mém počítači.
-                        </p>
-                        <p class="stack">Claude Code · LLM workflows · local LLM · Git</p>
-                    </div>
+                <article class="trad reveal">
+                    <p class="label">// e-shop</p>
+                    <h3>Trad Bohemia</h3>
+                    <p class="flow">Stripe Checkout → webhook → Printful → <span data-en="print and shipping">tisk a expedice</span></p>
+                    <p data-en="My own clothing shop on Cloudflare Pages. Two small server functions, no database and no stock. Stripe takes the payment, a signed webhook creates the order at Printful, and Printful prints and ships it.">Vlastní e-shop s oblečením na Cloudflare Pages. Dvě malé serverové funkce, žádná databáze a žádný sklad. Platbu vezme Stripe, podepsaný webhook založí objednávku v Printful a ten ji vytiskne a odešle.</p>
                 </article>
             </div>
 
-            <h3 class="older-h" data-en="Earlier and school projects">Starší a školní projekty</h3>
-            <ul class="older">
-                <li>
-                    <a href="https://github.com/oluusis/RealityEstate-ASP-NET" rel="noopener">Reality Estate</a>
-                    <span data-en="– property management web app in ASP.NET with a user part and an admin part (offers, requests, reviews).">– webová aplikace pro správu nemovitostí v ASP.NET s uživatelskou a administrátorskou částí (nabídky, poptávky, recenze).</span>
-                </li>
-                <li>
-                    <a href="https://github.com/oluusis/Maze-solver/tree/main/Maze%20solver%20part%203" rel="noopener">Maze-solver</a>
-                    <span data-en="– C# Windows Forms app that generates and solves mazes.">– C# Windows Forms aplikace, která generuje a řeší bludiště.</span>
-                </li>
-            </ul>
+            <article class="agents reveal">
+                <p class="label" data-en="// AI in development">// AI ve vývoji</p>
+                <h3 data-en="AI in my workflow">AI ve vývoji</h3>
+                <p class="flow" data-en="My own tooling for review, testing and security">Vlastní nástroje na review, testy a bezpečnost</p>
+                <p data-en="I do the architecture, design and final review myself. I built AI agents as tools for the routine work: code review, bug hunting, tests and release prep. With them I ran a security audit and penetration tests on the Merit Friends API and fixed what they found. Every change goes through tests and a testing environment before production. Private data is processed only locally.">Architekturu, návrh a finální review dělám sám. AI agenty jsem si postavil jako nástroje na rutinu: code review, hledání chyb, testy a přípravu vydání. Na Merit Friends API jsem s nimi udělal bezpečnostní audit a penetrační testy a nalezené problémy opravil. Každá změna projde testy a testovacím prostředím, než jde do produkce. Soukromá data zpracovávám jen lokálně.</p>
+                <p class="stack" data-en="Claude Code · security audit · penetration testing · CI/CD · local LLM">Claude Code · security audit · penetrační testy · CI/CD · lokální LLM</p>
+            </article>
 
-            <div class="older-shots">
-                <img class="myimg" src="images/generator.png" loading="lazy" alt="Maze-solver, generátor bludiště" data-en-alt="Maze-solver, maze generator">
-                <img class="myimg" src="images/solved.png" loading="lazy" alt="Maze-solver, vyřešené bludiště" data-en-alt="Maze-solver, solved maze">
-                <img class="myimg" src="images/index.png" loading="lazy" alt="Reality Estate, úvodní stránka" data-en-alt="Reality Estate, home page">
-                <img class="myimg" src="images/admin.png" loading="lazy" alt="Reality Estate, administrace" data-en-alt="Reality Estate, admin">
+            <h3 class="label older-h" data-en="// earlier and school projects">// starší a školní projekty</h3>
+            <div class="older reveal">
+                <a href="https://github.com/oluusis/Maze-solver/tree/main/Maze%20solver%20part%203" rel="noopener">
+                    <img src="images/solved.png" width="400" height="300" loading="lazy" alt="Maze-solver, vyřešené bludiště" data-en-alt="Maze-solver, solved maze">
+                    <span>Maze-solver <small data-en="C# Windows Forms, generates and solves mazes">C# Windows Forms, generuje a řeší bludiště</small></span>
+                </a>
+                <a href="https://github.com/oluusis/RealityEstate-ASP-NET" rel="noopener">
+                    <img src="images/index.png" width="400" height="300" loading="lazy" alt="Reality Estate, úvodní stránka" data-en-alt="Reality Estate, home page">
+                    <span>Reality Estate <small data-en="ASP.NET, offers and requests for property">ASP.NET, nabídky a poptávky nemovitostí</small></span>
+                </a>
+                <a href="https://github.com/oluusis/RealityEstate-ASP-NET" rel="noopener">
+                    <img src="images/admin.png" width="400" height="300" loading="lazy" alt="Reality Estate, administrace" data-en-alt="Reality Estate, admin">
+                    <span><span data-en="Reality Estate admin">Reality Estate, administrace</span> <small data-en="users, offers, reviews">uživatelé, nabídky, recenze</small></span>
+                </a>
+                <a href="https://github.com/oluusis/Maze-solver/tree/main/Maze%20solver%20part%203" rel="noopener">
+                    <img src="images/generator.png" width="400" height="300" loading="lazy" alt="Maze-solver, generátor bludiště" data-en-alt="Maze-solver, maze generator">
+                    <span><span data-en="Maze generator">Generátor bludiště</span> <small>C#, WinForms</small></span>
+                </a>
             </div>
-        </div>
+        </section>
 
-        <div class="center mycolumn-2" id="about">
-            <section class="center">
-                <h2 data-en="About me">O mně</h2>
+        <section class="sec" id="about" aria-labelledby="h-about">
+            <h2 class="code" id="h-about"><span class="comment" data-en="// about me">// o mně</span></h2>
 
-                <div class="scaleanim reveal">
-                    <p data-en="I am Oliver and I am based in Prague. I have been programming since high school and now I work on my own products and for clients as a freelancer.">
-                        Jsem Oliver a žiju v Praze. Programuju od střední školy a dnes pracuju na vlastních produktech i pro klienty jako freelancer.
-                    </p>
+            <div class="about">
+                <ol class="gitlog">
+                    <li class="reveal"><time>2026</time> <span data-en="Self-employed, IČO 21821844">OSVČ, IČO 21821844</span></li>
+                    <li class="reveal"><time>2025</time> <span data-en="Merit Friends and its API in production">Merit Friends a jeho API v provozu</span></li>
+                    <li class="reveal"><time>2024</time> <span data-en="School-leaving exam at SSŠVT">Maturita na SSŠVT</span></li>
+                    <li class="reveal"><time>2022–2023</time> <span data-en="Two internships at <a href='https://www.plus4u.net/cs/products'>Unicorn</a>, 30 days in total: JavaScript, Node.js, MongoDB, React">Dvě stáže v <a href="https://www.plus4u.net/cs/products">Unicornu</a>, dohromady 30 dní: JavaScript, Node.js, MongoDB, React</span></li>
+                    <li class="reveal"><time>2021</time> <span data-en="First HTML and CSS at school, C# from the second year">První HTML a CSS ve škole, C# od druhého ročníku</span></li>
+                </ol>
 
-                    <p data-en="I graduated from SSŠVT in 2024. In my second and third year I completed a 30-day internship at <a href='https://www.plus4u.net/cs/products'>Unicorn</a>, where I learned how a large software company works and gained experience with JavaScript, Node.js, MongoDB and React.">
-                        Maturoval jsem na SSŠVT v roce 2024. Ve druhém a třetím ročníku jsem absolvoval 30denní stáž v <a href="https://www.plus4u.net/cs/products">Unicornu</a>, kde jsem poznal chod velké softwarové firmy a získal zkušenosti s JavaScriptem, Node.js, MongoDB a Reactem.
-                    </p>
-
-                    <p data-en="Earlier I worked with C# and Microsoft SQL Server, configured virtualization on Linux and wrote freelance APIs in ASP.NET.">
-                        Dříve jsem pracoval s C# a Microsoft SQL Serverem, nastavoval virtualizaci na Linuxu a psal freelance API v ASP.NET.
-                    </p>
+                <div class="about-side">
+                    <p data-en="I am Oliver, I live in Prague and I have been programming since high school. Before I went freelance I worked with C# and SQL Server, set up virtualization on Linux and wrote ASP.NET APIs for small clients.">Jsem Oliver, žiju v Praze a programuju od střední školy. Než jsem začal na volné noze, pracoval jsem s C# a SQL Serverem, nastavoval virtualizaci na Linuxu a psal API v ASP.NET pro menší klienty.</p>
+                    <div class="certs">
+                        <img src="images/cyberCertificate.webp" width="160" loading="lazy" alt="Certifikát z kybernetické bezpečnosti" data-en-alt="Cybersecurity certificate">
+                        <img src="images/unicornCertificate.webp" width="160" loading="lazy" alt="Certifikát ze stáže v Unicornu" data-en-alt="Unicorn internship certificate">
+                    </div>
                 </div>
-            </section>
-        </div>
-
-        <div class="center">
-            <img class="myimg" src="images/cyberCertificate.webp" loading="lazy" alt="Certifikát z kybernetické bezpečnosti" data-en-alt="Cybersecurity certificate">
-            <img class="myimg" src="images/unicornCertificate.webp" loading="lazy" alt="Certifikát ze stáže v Unicornu" data-en-alt="Unicorn internship certificate">
-        </div>
+            </div>
+        </section>
 
     </main>
 
