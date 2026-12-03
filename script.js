@@ -4,19 +4,22 @@
 
     var nodes = document.querySelectorAll('[data-en]');
     var imgs = document.querySelectorAll('[data-en-alt]');
+    var labels = document.querySelectorAll('[data-en-label]');
     var buttons = document.querySelectorAll('.lang button');
     var titles = {
         cs: document.title,
-        en: 'Oliver Hruban | app, backend and AI developer | Prague'
+        en: 'Oliver Hruban | developer & software architect | Prague'
     };
 
     nodes.forEach(function (el) { el.setAttribute('data-cs', el.innerHTML); });
+    labels.forEach(function (el) { el.setAttribute('data-cs-label', el.getAttribute('aria-label')); });
     imgs.forEach(function (el) { el.setAttribute('data-cs-alt', el.getAttribute('alt')); });
 
     function setLang(lang) {
         var en = lang === 'en';
         nodes.forEach(function (el) { el.innerHTML = en ? el.getAttribute('data-en') : el.getAttribute('data-cs'); });
         imgs.forEach(function (el) { el.setAttribute('alt', en ? el.getAttribute('data-en-alt') : el.getAttribute('data-cs-alt')); });
+        labels.forEach(function (el) { el.setAttribute('aria-label', en ? el.getAttribute('data-en-label') : el.getAttribute('data-cs-label')); });
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
         document.documentElement.lang = lang;
         document.title = titles[lang];
