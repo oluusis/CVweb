@@ -170,6 +170,7 @@ p { margin: 0 0 .8rem; }
     .portrait { margin-top: 1rem; }
     .value { font-size: 1.3rem; }
     .pane.wide { grid-template-columns: 1fr; }
+    .es { grid-template-columns: 1fr; padding: 1.2rem; }
     .older { grid-template-columns: 1fr 1fr; }
     .mf { padding: 1.2rem; }
 }
@@ -190,7 +191,16 @@ p { margin: 0 0 .8rem; }
     .older { grid-template-columns: 1fr; }
 }
 
-.endscroll .links { margin-top: .4rem; }
+.es { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 2.2rem; align-items: center; padding: 1.8rem; margin-bottom: 1.5rem; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.es h3 { color: var(--orange-soft); font-size: 1.6rem; }
+.es-media { display: flex; gap: 14px; align-items: flex-end; }
+.browser { flex: 1 1 0; min-width: 0; border: 1px solid #3a404c; border-radius: 8px; overflow: hidden; background: #05060a; box-shadow: 0 14px 30px rgba(0, 0, 0, .45); }
+.browser-bar { display: flex; align-items: center; gap: 6px; padding: 6px 10px; background: var(--panel-2); border-bottom: 1px solid var(--line); }
+.browser-bar i { width: 8px; height: 8px; border-radius: 50%; background: #3c424d; }
+.browser-bar span { margin-left: 8px; padding: 1px 10px; font: .7rem var(--mono); color: var(--muted); background: var(--panel); border-radius: 4px; }
+.browser img { width: 100%; }
+.es-phone { flex: 0 0 26%; max-width: 130px; border-radius: 20px; padding: 4px; }
+.es-phone img { border-radius: 16px; }
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
