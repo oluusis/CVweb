@@ -170,7 +170,6 @@ p { margin: 0 0 .8rem; }
     .portrait { margin-top: 1rem; }
     .value { font-size: 1.3rem; }
     .pane.wide { grid-template-columns: 1fr; }
-    .es { grid-template-columns: 1fr; padding: 1.2rem; }
     .older { grid-template-columns: 1fr 1fr; }
     .mf { padding: 1.2rem; }
 }
@@ -212,3 +211,8 @@ p { margin: 0 0 .8rem; }
 
 .anchor { font: 700 .95rem var(--mono); color: var(--orange-soft); }
 .gitlog li a { color: var(--orange-soft); }
+
+@media (max-width: 860px) {
+    .es { grid-template-columns: 1fr; gap: 1.2rem; padding: 1.2rem; }
+    .es-phone { flex-basis: 30%; max-width: 110px; }
+}
