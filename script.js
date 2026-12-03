@@ -8,7 +8,7 @@
     var buttons = document.querySelectorAll('.lang button');
     var titles = {
         cs: document.title,
-        en: 'Oliver Hruban | developer & software architect | Prague & remote'
+        en: 'Oliver Hruban | Developer & software architect | Flutter & .NET'
     };
 
     nodes.forEach(function (el) { el.setAttribute('data-cs', el.innerHTML); });
@@ -44,16 +44,21 @@
     }
     if (wanted === 'en') { setLang('en'); }
 
-    // reveal on scroll
+    // reveal on scroll. Items already on screen show at once, everything shows after 1.5 s at the latest.
     var items = document.querySelectorAll('.reveal');
+    function showAll() { items.forEach(function (el) { el.classList.add('in'); }); }
     if ('IntersectionObserver' in window) {
         var io = new IntersectionObserver(function (entries) {
             entries.forEach(function (e) {
                 if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
             });
         }, { threshold: 0.1 });
-        items.forEach(function (el) { io.observe(el); });
+        items.forEach(function (el) {
+            var r = el.getBoundingClientRect();
+            if (r.top < window.innerHeight && r.bottom > 0) { el.classList.add('in'); } else { io.observe(el); }
+        });
+        setTimeout(showAll, 1500);
     } else {
-        items.forEach(function (el) { el.classList.add('in'); });
+        showAll();
     }
 })();
