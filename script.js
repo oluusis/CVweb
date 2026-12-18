@@ -9,7 +9,7 @@
     var buttons = document.querySelectorAll('.lang button');
     var titles = {
         cs: document.title,
-        en: 'Oliver Hruban | Developer & software architect | Flutter & .NET'
+        en: 'Oliver Hruban | Senior full-stack developer & software architect'
     };
 
     nodes.forEach(function (el) { el.setAttribute('data-cs', el.innerHTML); });
@@ -46,6 +46,27 @@
         if (!wanted) { wanted = 'en'; }
     }
     if (wanted === 'en') { setLang('en'); }
+
+    // email links: copy the address too, because mailto: opens nothing when no mail app is set up
+    var toast = document.createElement('div');
+    toast.className = 'toast';
+    toast.setAttribute('role', 'status');
+    toast.setAttribute('aria-live', 'polite');
+    document.body.appendChild(toast);
+    var toastTimer;
+    document.querySelectorAll('a[href^="mailto:"]').forEach(function (a) {
+        a.addEventListener('click', function () {
+            var addr = a.getAttribute('href').slice(7).split('?')[0];
+            if (!navigator.clipboard || !navigator.clipboard.writeText) { return; }
+            navigator.clipboard.writeText(addr).then(function () {
+                var en = document.documentElement.lang === 'en';
+                toast.textContent = (en ? 'Copied: ' : 'Zkopírováno: ') + addr;
+                toast.classList.add('show');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2500);
+            }, function () { });
+        });
+    });
 
     // reveal on scroll. Items already on screen show at once, everything shows after 1.5 s at the latest.
     var items = document.querySelectorAll('.reveal');
