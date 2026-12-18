@@ -46,7 +46,7 @@ a:hover { color: #fff; }
 .brand { display: flex; flex-direction: column; gap: 4px; }
 #logo { background: var(--orange); color: #14161a; font-weight: 700; font-size: 1.35rem; padding: 4px 14px; text-decoration: none; letter-spacing: -.01em; }
 #logo:hover { color: #14161a; background: #ff9d26; }
-.typed { margin: 0; padding-left: 14px; font: .82rem var(--mono); color: var(--muted); white-space: nowrap; animation: type 2.2s steps(48) .4s both; }
+.typed { margin: 0; padding-left: 14px; font: .82rem var(--mono); color: var(--muted); white-space: nowrap; animation: type 2s steps(41) .4s both; }
 @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
 
 .nav { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 22px; }
